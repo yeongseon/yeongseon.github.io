@@ -139,3 +139,13 @@ date,package,last_day,last_week,last_month
 2026-11-23,azure-functions-openapi,107,2207,13400
 2026-11-23,azure-functions-scaffold,4,20,169
 2026-11-23,azure-functions-validation,54,176,2487
+2026-11-30,azure-functions-cookbook,,,
+2026-11-30,azure-functions-db,15,96,1333
+2026-11-30,azure-functions-doctor,31,205,1835
+2026-11-30,azure-functions-durable-graph,,,
+2026-11-30,azure-functions-knowledge,,,
+2026-11-30,azure-functions-langgraph,57,554,3289
+2026-11-30,azure-functions-logging,50,173,2558
+2026-11-30,azure-functions-openapi,168,2268,12274
+2026-11-30,azure-functions-scaffold,1,42,180
+2026-11-30,azure-functions-validation,33,326,2123

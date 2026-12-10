@@ -1,4 +1,5 @@
 ---
+title: Azure Functions Python DX Toolkit – OpenAPI, validation, logging and diagnostics
 description: A developer-experience toolkit for Azure Functions in Python — generate OpenAPI docs, validate requests, structure logs, run pre-deploy diagnostics, and scaffold projects.
 ---
 
@@ -20,7 +21,7 @@ In real projects, developers solve the same problems repeatedly:
 - How should I structure a production-style project?
 - Where can I find practical examples beyond the official quickstarts?
 
-This toolkit organizes those missing pieces into small, focused open-source projects.
+This toolkit organizes those missing pieces into small, focused open-source projects. It is an independent community project, not an official Microsoft product. Each package can be adopted separately; see the [installation and tool selection guide](getting-started.md) for PyPI links and the recommended starting point.
 
 ---
 

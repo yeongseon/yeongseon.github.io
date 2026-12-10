@@ -17,3 +17,22 @@ triggered by pushes to `main` or a manual workflow dispatch:
 3. Upload the assembled `site/` artifact and deploy it to GitHub Pages.
 
 The published site is the workflow artifact, not the raw `main` branch root.
+
+## Local checks
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 scripts/lint_doc_links.py
+mkdocs build --strict
+```
+
+The citation check scans `docs/**/*.md` for third-party GitHub source links
+using known mutable refs such as `main` or `master`. Links owned by `yeongseon`
+are exempt because they intentionally track project sources. Other refs are
+accepted as potential tags, not proven immutable.
+
+Run `python3 scripts/lint_doc_links.py --verify-refs` to additionally check
+targets for HTTP 404 responses. Rate limits and network errors are reported as
+`UNVERIFIED`, not successful checks. The read-only Documentation citations
+workflow runs the static check on relevant pull requests and the network check
+weekly or on manual dispatch; neither job deploys the site.

@@ -1,10 +1,22 @@
 ---
+title: Install Azure Functions Python developer tools
 description: Get started with the Azure Functions Python DX Toolkit — install focused PyPI packages for OpenAPI, validation, and logging, and build a documented HTTP API.
 ---
 
 # Getting Started
 
-The toolkit is a set of independent PyPI packages. Install only the ones you need.
+The toolkit contains independent developer tools for Azure Functions Python. Install only the packages you need; the Cookbook is a collection of examples, not a PyPI package. These community-maintained tools complement the official Azure Functions SDK and Core Tools rather than replacing them.
+
+| If you need to… | Start with |
+| --- | --- |
+| Generate OpenAPI or Swagger documentation for HTTP triggers | [azure-functions-openapi](https://pypi.org/project/azure-functions-openapi/) |
+| Validate HTTP request and response data | [azure-functions-validation](https://pypi.org/project/azure-functions-validation/) |
+| Add invocation-aware structured logging | [azure-functions-logging](https://pypi.org/project/azure-functions-logging/) |
+| Diagnose project configuration before deployment | [azure-functions-doctor](https://pypi.org/project/azure-functions-doctor/) |
+| Scaffold a new Functions Python project | [azure-functions-scaffold](https://pypi.org/project/azure-functions-scaffold/) |
+| Find runnable examples and architecture patterns | [Azure Functions Python Cookbook](/azure-functions-python/cookbook/) |
+
+Check the linked package documentation for supported Python versions, installation options, and limitations.
 
 ## Build a documented HTTP API
 

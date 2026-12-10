@@ -1,0 +1,29 @@
+name: Documentation citations
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'scripts/lint_doc_links.py'
+      - '.github/workflows/doc-links.yml'
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  citations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reject mutable third-party citations
+        run: python3 scripts/lint_doc_links.py
+      - name: Check published citation targets
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/lint_doc_links.py --verify-refs

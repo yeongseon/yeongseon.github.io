@@ -27,6 +27,7 @@
 
 - [Platform mechanics](https://yeongseon.dev/azure-functions-python/platform/): Neutral, source-pinned explanations of how the Azure Functions runtime and Python worker behave.
 - [How the worker binds handlers](https://yeongseon.dev/azure-functions-python/platform/how-the-worker-binds-handlers/): How the worker maps a FunctionLoadRequest to your function and binds parameters by name, and why decorator order matters.
+- [How correlation works](https://yeongseon.dev/azure-functions-python/platform/how-correlation-works/): Neutral explanation of invocation IDs, record enrichment, thread context and Application Insights operation_Id; package-specific usage stays in Logging.
 
 ## Meta
 

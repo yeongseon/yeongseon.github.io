@@ -54,6 +54,7 @@ nav:
       - Platform mechanics:
           - Overview: azure-functions-python/platform/index.md
           - How the worker binds handlers: azure-functions-python/platform/how-the-worker-binds-handlers.md
+          - How correlation works: azure-functions-python/platform/how-correlation-works.md
   - About: about.md
 
 markdown_extensions:

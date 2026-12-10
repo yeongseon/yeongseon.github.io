@@ -40,6 +40,7 @@ lane exercises the live worker contract against pre-release `azure-functions`.
 | Page | What it explains |
 |---|---|
 | [How the worker binds handlers](how-the-worker-binds-handlers.md) | How the Python worker maps a `FunctionLoadRequest` to your function and binds parameters **by name**, and why decorator order matters. |
+| [How correlation works](how-correlation-works.md) | Invocation IDs, log-record enrichment boundaries, thread context and the distinction from distributed-trace IDs. |
 
 ## Principles
 

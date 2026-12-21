@@ -12,7 +12,7 @@ BASE = "https://yeongseon.dev/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ROUTES = ("", "about/", "tech/", "education/", "records/", "contact/")
 EVIDENCE = ("ack", "appreciation", "army-2022", "confirmation-1", "confirmation-2",
-            "confirmation-3", "confirmation-4", "itops", "kibwa-2022", "ossca-2022", "university-2021")
+            "confirmation-3", "confirmation-4", "itops", "kibwa-2022", "kibwa-2023", "ossca-2022", "university-2021")
 BEACON = """<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "325f7a8be7f445f3996e61acb209f46c"}'></script>"""
 
 def raster_pdf(jpeg, output):

@@ -93,3 +93,6 @@ done
 echo "stage-docs: wrote $SITE_ROOT/sitemap-index.xml"
 
 echo "stage-docs: done"
+
+# Overlay the bilingual personal homepage after all documentation is assembled.
+python3 scripts/stage-personal-site.py --site-root "$SITE_ROOT"

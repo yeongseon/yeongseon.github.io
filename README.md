@@ -36,3 +36,13 @@ targets for HTTP 404 responses. Rate limits and network errors are reported as
 `UNVERIFIED`, not successful checks. The read-only Documentation citations
 workflow runs the static check on relevant pull requests and the network check
 weekly or on manual dispatch; neither job deploys the site.
+
+## Bilingual personal site
+
+The approved English (`/`) and Korean (`/ko/`) pages live in `personal-site/`.
+After MkDocs and the tool documentation are assembled, `scripts/stage-personal-site.py`
+overlays the 12 personal pages, merges their canonical URLs into the central sitemap,
+keeps the existing documentation routes and sitemap index, and adds the site's
+Cloudflare Web Analytics beacon. Only the explicitly approved, redacted JPEGs
+are staged; downloadable PDFs are constructed from those same images, without
+an original text layer. Do not commit original award documents or private review materials.

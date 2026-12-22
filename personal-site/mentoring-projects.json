@@ -6,17 +6,21 @@
       "program": "스마트해운물류×ICT 멘토링",
       "title": "선박 탄소집약도(CII) 예측 및 운항 의사결정 지원",
       "summary": "중소 선사가 선박 운항 중 발생하는 온실가스 배출량을 계산하고 환경 규제에 대응할 수 있도록 돕는 시스템.",
-      "mentoring": "해결사 팀의 프로젝트 멘토로 참여했다. 개발은 팀이 수행했으며, 세부 지도 내용은 공개 자료에서 구분하지 않았다.",
+      "mentoring": "스마트해운물류×ICT 멘토로 해결사 팀을 지도했다.",
       "result": "지도팀 대상(해양수산부 장관상)",
-      "evidence": "운영사무국 수상 통보, 성과보고회 보도"
+      "evidence": "운영사무국 수상 통보, 성과보고회 보도",
+      "role": "프로젝트 멘토",
+      "work": "선박 운항 데이터에 기반해 탄소집약도(CII)를 산정·예측하고, 환경 규제에 대응할 수 있는 운항 의사결정 지원 서비스를 기획했다."
     },
     "en": {
       "program": "Smart Shipping & Logistics × ICT Mentoring",
       "title": "Ship carbon intensity (CII) and operational decision support",
       "summary": "A system designed to help smaller shipping companies calculate greenhouse gas emissions and respond to environmental regulations.",
-      "mentoring": "I participated as the team's mentor. The team carried out development; individual mentoring interventions are not specified in the public record.",
+      "mentoring": "Mentored the team in the Smart Shipping & Logistics × ICT program.",
       "result": "Grand Prize (Minister of Oceans and Fisheries Award), awarded to the team",
-      "evidence": "Organizer's award notification and event coverage"
+      "evidence": "Organizer's award notification and event coverage",
+      "role": "Project mentor",
+      "work": "The team designed a service to estimate and forecast carbon intensity from ship operational data and support decisions under emissions regulations."
     },
     "links": [
       [
@@ -33,24 +37,40 @@
       "program": "스마트해운물류×ICT 멘토링",
       "title": "MooriSense — 스마트 계류줄 관리 시스템",
       "summary": "항만에 정박한 선박의 계류줄 장력을 실시간 측정·분석·제어하는 프로젝트.",
-      "mentoring": "스마트해운물류 ICT 멘토로 팀의 프로젝트를 지도했다. 구체적 구현은 팀의 작업이다.",
-      "result": "지도팀 금상(울산항만공사장상)",
-      "evidence": "공식 역대 수상작 기록"
+      "mentoring": "스마트해운물류 ICT 프로젝트 멘토로 참여했다.",
+      "result": "지도팀 금상(울산항만공사장상). 팀 연구 논문 「스마트 계류줄 관리 시스템 MooriSense의 설계와 구현」 ACK 2025 논문집 게재.",
+      "evidence": "공식 역대 수상작 및 ACK 2025 학술대회 논문집",
+      "role": "프로젝트 멘토",
+      "work": "계류줄 장력과 거리 데이터를 센서로 수집하고 모터 제어 모듈과 연동했다. 대시보드에서 장력 변화를 시각화하고 임계값을 넘으면 알림을 발생시키며, 복수의 윈치가 협력해 장력 불균형을 완화하도록 설계했다."
     },
     "en": {
       "program": "Smart Shipping & Logistics × ICT Mentoring",
       "title": "MooriSense — smart mooring line management",
       "summary": "A project for monitoring, analyzing and controlling mooring line tension in real time.",
-      "mentoring": "I mentored the project under the Smart Shipping & Logistics ICT program; the implementation belongs to the team.",
-      "result": "Gold (Ulsan Port Authority President's Award), awarded to the team",
-      "evidence": "Official winning project archive"
+      "mentoring": "Served as project mentor in the maritime ICT program.",
+      "result": "Team Gold Award (Ulsan Port Authority President's Award); the team's MooriSense design and implementation paper appeared in the ACK 2025 proceedings.",
+      "evidence": "Official winning project archive and ACK 2025 proceedings",
+      "role": "Project mentor",
+      "work": "The team integrated tension and distance sensing with motor control, visualized tension in a desktop dashboard, issued threshold alerts and designed coordinated winch control to mitigate imbalance."
     },
     "links": [
       [
         "공식 수상작",
         "Official winning projects",
         "https://www.usmac.or.kr/prog/award/kor/01/sub02_02_01/list.do"
+      ],
+      [
+        "ACK 2025 논문",
+        "ACK 2025 paper",
+        "https://www.manuscriptlink.com/society/kips/conference/ack2025/file/downloadSoConfManuscript/abs/KIPS_C2025B0076F#page=1"
       ]
+    ],
+    "stack": [
+      "Load cell",
+      "Ultrasonic sensor",
+      "Encoder",
+      "Motor control",
+      "Desktop dashboard"
     ]
   },
   {
@@ -60,19 +80,29 @@
       "program": "한이음 ICT 드림업",
       "title": "엣지 컴퓨팅·온디바이스 AI 기반 교통 법규 위반 탐지 및 신고 자동화",
       "summary": "엣지 컴퓨팅과 기기 내 AI로 교통 법규 위반을 탐지하고 신고 과정을 지원하는 것을 목표로 했다.",
-      "mentoring": "프로젝트 자료와 2025년 4~7월 활동 기록을 보관하고 있다. 구체적인 기술 지도 내용은 추가 확인 후 기록한다.",
-      "result": "중간보고서 보관 · 최종 결과 및 수상 여부 미확인",
-      "evidence": "프로젝트 폴더 및 중간보고서 기록"
+      "mentoring": "ICT 드림업 프로젝트 멘토로 참여했다.",
+      "evidence": "프로젝트 폴더 및 중간보고서 기록",
+      "role": "프로젝트 멘토",
+      "work": "교통 위반 탐지와 신고 과정의 자동화를 목표로, 영상 데이터를 기기 가까이에서 처리하고 온디바이스 AI로 판단하는 과제를 진행했다.",
+      "period": "2025.04–07 활동 기록",
+      "stackLabel": "프로젝트 기술 주제"
     },
     "en": {
       "program": "Hanium ICT Dream-Up",
       "title": "Edge computing and on-device AI for traffic violation detection and reporting",
       "summary": "A project aiming to use edge computing and on-device AI to detect traffic violations and support reporting.",
-      "mentoring": "Project materials and activity records from spring to July 2025 are on file. Specific technical mentoring details remain to be verified.",
-      "result": "Interim report on file; final outcome and award status unverified",
-      "evidence": "Project archive and interim report records"
+      "mentoring": "Served as an ICT Dream-Up project mentor.",
+      "evidence": "Project archive and interim report records",
+      "role": "Project mentor",
+      "work": "The project investigated processing video near the device and using on-device AI to detect traffic violations and support reporting automation.",
+      "period": "Apr–Jul 2025 activity",
+      "stackLabel": "Technical focus"
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "Edge computing",
+      "On-device AI"
+    ]
   },
   {
     "slug": "2025-infrastructure-as-a-block",
@@ -80,18 +110,20 @@
     "ko": {
       "program": "한이음 ICT 드림업",
       "title": "Infrastructure as a Block",
-      "summary": "인프라를 블록 단위로 다루는 개념을 주제로 한 프로젝트. 구체적인 기능과 구현 방식은 확인 전이다.",
-      "mentoring": "프로젝트 자료와 2025년 4~7월 활동 기록을 보관하고 있다. 구체적인 기술 지도 내용은 추가 확인 후 기록한다.",
-      "result": "중간보고서 보관 · 최종 결과 및 수상 여부 미확인",
-      "evidence": "프로젝트 폴더 및 중간보고서 기록"
+      "summary": "인프라 구성을 블록 단위로 표현하는 방법을 탐색한 ICT 프로젝트.",
+      "mentoring": "ICT 드림업 프로젝트 멘토로 참여했다.",
+      "evidence": "프로젝트 폴더 및 중간보고서 기록",
+      "role": "프로젝트 멘토",
+      "period": "2025.04–07 활동 기록"
     },
     "en": {
       "program": "Hanium ICT Dream-Up",
       "title": "Infrastructure as a Block",
-      "summary": "A project exploring a block-based infrastructure concept. Specific functionality and implementation remain unverified.",
-      "mentoring": "Project materials and activity records from spring to July 2025 are on file. Specific technical mentoring details remain to be verified.",
-      "result": "Interim report on file; final outcome and award status unverified",
-      "evidence": "Project archive and interim report records"
+      "summary": "An ICT project exploring block-based representation of infrastructure.",
+      "mentoring": "Served as an ICT Dream-Up project mentor.",
+      "evidence": "Project archive and interim report records",
+      "role": "Project mentor",
+      "period": "Apr–Jul 2025 activity"
     },
     "links": []
   },
@@ -102,17 +134,21 @@
       "program": "한이음 ICT 드림업",
       "title": "Green Whisper — AI 기반 인터랙티브 식물 교감",
       "summary": "AI를 활용해 식물과 상호작용하는 경험을 탐색한 프로젝트.",
-      "mentoring": "프로젝트 자료와 2025년 4~7월 활동 기록을 보관하고 있다. 구체적인 기술 지도 내용은 추가 확인 후 기록한다.",
-      "result": "중간보고서 보관 · 최종 결과 및 수상 여부 미확인",
-      "evidence": "프로젝트 폴더 및 중간보고서 기록"
+      "mentoring": "ICT 드림업 프로젝트 멘토로 참여했다.",
+      "evidence": "프로젝트 폴더 및 중간보고서 기록",
+      "role": "프로젝트 멘토",
+      "work": "식물과 사용자 사이의 상호작용에 AI를 활용하는 서비스 아이디어를 개발했다.",
+      "period": "2025.04–07 활동 기록"
     },
     "en": {
       "program": "Hanium ICT Dream-Up",
       "title": "Green Whisper — AI-based interactive plant engagement",
       "summary": "A project exploring AI-enabled interactions with plants.",
-      "mentoring": "Project materials and activity records from spring to July 2025 are on file. Specific technical mentoring details remain to be verified.",
-      "result": "Interim report on file; final outcome and award status unverified",
-      "evidence": "Project archive and interim report records"
+      "mentoring": "Served as an ICT Dream-Up project mentor.",
+      "evidence": "Project archive and interim report records",
+      "role": "Project mentor",
+      "work": "The project explored a service concept using AI to support interactions between people and plants.",
+      "period": "Apr–Jul 2025 activity"
     },
     "links": []
   },
@@ -123,17 +159,21 @@
       "program": "스마트인재개발원",
       "title": "신기술 아이디어 경진대회 — 서면 멘토링",
       "summary": "마이스터고 학생 세 팀의 신기술 아이디어 산출물을 검토하는 활동.",
-      "mentoring": "2025년 7월 29일 세 팀에 각각 서면 피드백을 작성해 제출했다. 팀별 주제와 성과는 확인 전까지 공개하지 않는다.",
-      "result": "세 팀에 피드백 제출 완료",
-      "evidence": "서면 멘토링 제출 메일 및 활동일지"
+      "mentoring": "세 팀의 아이디어 산출물을 각각 검토하고 서면 피드백을 작성해 제출했다.",
+      "evidence": "서면 멘토링 제출 메일 및 활동일지",
+      "role": "서면 멘토",
+      "period": "2025.07.29",
+      "work": "2025년 7월 29일 마이스터고 세 팀의 신기술 아이디어 산출물 검토 및 서면 피드백 작성."
     },
     "en": {
       "program": "Smart Human Resources Development Institute",
       "title": "New technology idea competition — written mentoring",
       "summary": "Review of idea proposals from three vocational high-school teams.",
-      "mentoring": "I prepared and submitted written feedback for each team on July 29, 2025. Individual topics and outcomes are not published until verified.",
-      "result": "Feedback submitted for all three teams",
-      "evidence": "Feedback submission email and activity logs"
+      "mentoring": "Reviewed each team's idea proposal and submitted individual written feedback.",
+      "evidence": "Feedback submission email and activity logs",
+      "role": "Written-feedback mentor",
+      "period": "29 July 2025",
+      "work": "Reviewed technology idea proposals from three vocational high-school teams and prepared written feedback on 29 July 2025."
     },
     "links": []
   },
@@ -143,20 +183,36 @@
     "ko": {
       "program": "한이음 ICT멘토링",
       "title": "위성측위시스템 경유점 기반 자율주행 모바일 배송 로봇",
-      "summary": "위성측위와 경유점 정보를 이용해 지정된 경로를 따라 이동하는 배송 로봇을 개발하는 과제.",
-      "mentoring": "ICT 프로젝트 멘토로 참여했다. 기술별 지도 내용은 추가 확인 후 기록할 예정이다.",
-      "result": "최종보고서 보관 · 수상 여부 미확인",
-      "evidence": "프로젝트 최종보고서(개인 보관)"
+      "summary": "캠퍼스나 공동주택 같은 실외 공간에서 경유점을 따라 이동하고 배송을 수행할 수 있는 모바일 로봇을 개발했다.",
+      "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
+      "evidence": "프로젝트 최종보고서(개인 보관)",
+      "role": "프로젝트 멘토",
+      "work": "u-blox F9P 위성측위와 NRTK 보정, LiDAR 및 깊이 카메라를 활용했다. ROS 기반 경로 계획에 개선된 PRM(DBPRM)을 적용해 전역 경로를 생성하고 장애물 회피와 국소 경로 계획을 구성했다. 차동 구동형 로봇에 적재함을 장착했다.",
+      "result": "팀이 차동 구동형 배송 로봇 시제품을 제작했다."
     },
     "en": {
       "program": "Hanium ICT Mentoring",
       "title": "Waypoint-based autonomous mobile delivery robot",
-      "summary": "A delivery robot project exploring navigation along waypoints using satellite positioning.",
-      "mentoring": "I participated as an ICT project mentor. Detailed technical mentoring notes are not yet verified.",
-      "result": "Final report on file; award status unverified",
-      "evidence": "Project final report (private archive)"
+      "summary": "The team developed a mobile delivery robot intended to follow waypoints outdoors, such as on campuses or residential grounds.",
+      "mentoring": "Served as the Hanium ICT project mentor.",
+      "evidence": "Project final report (private archive)",
+      "role": "Project mentor",
+      "work": "The robot used u-blox F9P positioning with NRTK correction, LiDAR and a depth camera. ROS-based navigation included a modified PRM (DBPRM) for global planning, obstacle avoidance and local planning. The differential-drive prototype included a cargo compartment.",
+      "result": "The team built a physical differential-drive delivery robot prototype."
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "ROS 1 Noetic",
+      "Ubuntu 20.04",
+      "C++",
+      "Python",
+      "GNSS / NRTK (VRS)",
+      "LiDAR",
+      "SLAM",
+      "RealSense",
+      "IMU",
+      "ODROID"
+    ]
   },
   {
     "slug": "2024-careersync",
@@ -164,41 +220,85 @@
     "ko": {
       "program": "한이음 ICT멘토링",
       "title": "CareerSync — RAG 기반 채용정보 제공 챗봇",
-      "summary": "채용 정보를 검색하고 질문에 맞는 정보를 제공하기 위해 검색증강생성(RAG)을 적용한 챗봇 서비스.",
-      "mentoring": "프로젝트 멘토로 참여했다. 변경된 프로젝트명과 결과보고서가 남아 있다.",
+      "summary": "채용 공고를 직접 찾아다니는 부담을 줄이기 위해, 최신 채용정보와 사용자의 경력·관심사를 연결해 답변하는 RAG 챗봇을 개발했다.",
+      "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
       "result": "지도팀 입선",
-      "evidence": "프로젝트명 변경 메일 및 최종보고서"
+      "evidence": "최종보고서 및 공개 백엔드·AI 저장소",
+      "role": "프로젝트 멘토",
+      "work": "채용 공고 크롤링과 Airflow 데이터 수집 파이프라인, ChromaDB 기반 검색·생성, 사용자 이력과 대화 맥락을 반영한 채용 추천을 구성했다. Spring Boot 백엔드는 Azure SQL Database·Cosmos DB·Redis를 사용하며 AI 모듈은 Docker Compose로 실행하도록 구성했다."
     },
     "en": {
       "program": "Hanium ICT Mentoring",
       "title": "CareerSync — RAG recruitment information chatbot",
-      "summary": "A chatbot using retrieval-augmented generation (RAG) to help users find recruitment information.",
-      "mentoring": "I participated as project mentor. The revised project title and final report are on file.",
+      "summary": "A RAG chatbot connecting current job listings with a user's career history and interests.",
+      "mentoring": "Served as the Hanium ICT project mentor.",
       "result": "Team selected for recognition",
-      "evidence": "Project title change email and final report"
+      "evidence": "Final report and public backend and AI repositories",
+      "role": "Project mentor",
+      "work": "The team built job-data crawling and Airflow ingestion, ChromaDB retrieval and generation, and personalized recommendations based on user history and chat context. The Spring Boot backend uses Azure SQL Database, Cosmos DB and Redis; the AI module is configured for Docker Compose."
     },
-    "links": []
+    "links": [
+      [
+        "GitHub — Backend",
+        "GitHub — Backend",
+        "https://github.com/CareerSync/careersync-backend"
+      ],
+      [
+        "GitHub — AI",
+        "GitHub — AI",
+        "https://github.com/CareerSync/careersync-ai"
+      ]
+    ],
+    "stack": [
+      "Python",
+      "Java",
+      "React",
+      "FastAPI",
+      "Spring Boot",
+      "RAG",
+      "OpenAI API",
+      "ChromaDB",
+      "Redis",
+      "Azure SQL Database",
+      "Azure Cosmos DB",
+      "Airflow",
+      "Docker",
+      "GitHub Actions"
+    ]
   },
   {
     "slug": "2024-campus-notice-rag",
     "year": 2024,
     "ko": {
       "program": "한이음 ICT멘토링",
-      "title": "RAG 기반 학사 공지 알림 챗봇",
-      "summary": "학생이 필요한 학사 공지를 찾고 확인하는 일을 돕는 검색증강생성 기반 챗봇.",
-      "mentoring": "ICT 프로젝트 멘토로 참여했다. 세부 지도 내용은 확인된 범위에서만 추가할 예정이다.",
-      "result": "최종보고서 보관 · 수상 여부 미확인",
-      "evidence": "프로젝트 최종보고서(개인 보관)"
+      "title": "KAGGOM CHAT — RAG 기반 학사 공지 알림 챗봇",
+      "summary": "여러 학사 공지에서 필요한 정보를 찾아야 하는 학생들을 위해 학교 공지 내용을 질문으로 검색할 수 있는 챗봇을 개발했다.",
+      "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
+      "evidence": "프로젝트 최종보고서(개인 보관)",
+      "role": "프로젝트 멘토",
+      "work": "학교 공지 수집, 문서 임베딩과 코사인 유사도 기반 Top-K 검색, 출처 링크를 포함한 응답을 구성했다. 학과·학년·관심사에 맞춘 공지, 이미지 텍스트 인식 및 번역 기능도 보고서에 기록되어 있다.",
+      "result": "팀이 채팅 및 사용자 설정 화면을 포함한 웹 시제품을 제작했다."
     },
     "en": {
       "program": "Hanium ICT Mentoring",
-      "title": "RAG chatbot for academic notices",
-      "summary": "A retrieval-augmented chatbot designed to help students find relevant academic announcements.",
-      "mentoring": "I participated as an ICT project mentor; specific mentoring interventions are not yet verified.",
-      "result": "Final report on file; award status unverified",
-      "evidence": "Project final report (private archive)"
+      "title": "KAGGOM CHAT — RAG chatbot for academic notices",
+      "summary": "The team developed a chatbot so students could query academic announcements instead of manually browsing multiple notices.",
+      "mentoring": "Served as the Hanium ICT project mentor.",
+      "evidence": "Project final report (private archive)",
+      "role": "Project mentor",
+      "work": "The project collected campus notices and used document embeddings with cosine-similarity top-K retrieval and linked sources. The report also describes personalized notices, image text recognition and translation.",
+      "result": "The team produced a web prototype with chat and profile settings."
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "Python",
+      "JavaScript",
+      "Microsoft Azure",
+      "RAG",
+      "LLM",
+      "Embeddings",
+      "Cosine similarity"
+    ]
   },
   {
     "slug": "2024-smart-parking",
@@ -206,20 +306,33 @@
     "ko": {
       "program": "한이음 ICT멘토링",
       "title": "스마트 파킹 — 빌라 주차 관리 애플리케이션",
-      "summary": "주차 공간이 협소한 빌라의 주차 문제를 해결하기 위한 인공지능 관리 애플리케이션.",
-      "mentoring": "ICT 프로젝트 멘토로 참여했다. 결과보고서로 프로젝트명과 진행을 확인했다.",
+      "summary": "주차면이 부족한 빌라에서 현재 주차 가능 여부를 확인하고 차량 간 주차 갈등을 줄이기 위한 영상 기반 관리 애플리케이션.",
+      "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
       "result": "지도팀 입선",
-      "evidence": "프로젝트 최종보고서(개인 보관)"
+      "evidence": "프로젝트 최종보고서(개인 보관)",
+      "role": "프로젝트 멘토",
+      "work": "카메라 영상으로 주차 현황과 차량 번호를 인식하고, 차량별 이용 시간에서 예상 출차 시간을 추정하는 기능을 설계했다. 보고서에는 YOLO 기반 영상 분석, SQLite 상태 저장, HTML·CSS·JavaScript 화면, 알림 및 게시판 기능이 기술되어 있다. GitHub 기능별 브랜치와 코드 리뷰를 활용했다.",
+      "stackLabel": "보고서에 명시된 설계 기술"
     },
     "en": {
       "program": "Hanium ICT Mentoring",
       "title": "Smart Parking — parking management for small residential buildings",
-      "summary": "An AI-based parking management application for residential buildings with limited parking space.",
-      "mentoring": "I participated as an ICT project mentor; the final report confirms the project.",
+      "summary": "A camera-based parking management application for small residential buildings with limited spaces.",
+      "mentoring": "Served as the Hanium ICT project mentor.",
       "result": "Team selected for recognition",
-      "evidence": "Project final report (private archive)"
+      "evidence": "Project final report (private archive)",
+      "role": "Project mentor",
+      "work": "The team designed occupancy and license-plate recognition from camera images and estimated departure times from parking history. The report describes YOLO-based analysis, SQLite state storage, an HTML/CSS/JavaScript UI, alerts and a message board. The development process used feature branches and code review.",
+      "stackLabel": "Design technologies in the report"
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "YOLO",
+      "SQLite",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
   },
   {
     "slug": "2024-festival-ai-chatbot",
@@ -228,17 +341,21 @@
       "program": "인공지능사관학교 실전역량 프로젝트",
       "title": "AI 챗봇을 활용한 축제 플랫폼",
       "summary": "축제를 찾는 이용자가 일정이나 행사 정보를 챗봇으로 확인하는 서비스를 기획했다.",
-      "mentoring": "처음에는 지역과 개발 범위를 좁히고 RAG 챗봇부터 만들도록 제안했다. 이후 Docker 기반 컨테이너화, 마이크로서비스, Redis 캐싱, API Gateway·로드밸런싱, CDN을 소개하고 발표·데모를 함께 논의했다.",
-      "result": "2024년 10~11월 멘토링 일지 7회 확인 · 수상 여부 미확인",
-      "evidence": "2024년 실전역량 프로젝트 멘토링 일지"
+      "mentoring": "처음에는 한 지역으로 범위를 좁히고 RAG 챗봇을 MVP로 만들도록 제안했다. Docker, 마이크로서비스, Redis 캐싱, API Gateway·로드밸런싱, CDN 등 확장 설계와 발표·데모 구성을 함께 논의했다.",
+      "evidence": "2024년 실전역량 프로젝트 멘토링 일지",
+      "role": "프로젝트 멘토",
+      "work": "지역 축제와 행사 정보를 모아 사용자가 원하는 일정·행사를 챗봇으로 찾는 서비스 기획.",
+      "period": "2024.10–11"
     },
     "en": {
       "program": "AI Academy practical project",
       "title": "Festival platform with an AI chatbot",
       "summary": "A service idea to let festival visitors ask a chatbot about schedules and events.",
-      "mentoring": "I suggested narrowing the initial scope to one region and starting with RAG. Later sessions covered Docker, microservices, Redis caching, API gateways, load balancing and CDNs, as well as demo preparation.",
-      "result": "Seven mentoring sessions documented, October–November 2024; award status unverified",
-      "evidence": "Practical project mentoring logs"
+      "mentoring": "Recommended starting with one region and a RAG chatbot MVP. Discussed Docker, microservices, Redis caching, API gateways, load balancing, CDNs and demo preparation.",
+      "evidence": "Practical project mentoring logs",
+      "role": "Project mentor",
+      "work": "Designed a service concept for finding festival schedules and events using a chatbot.",
+      "period": "Oct–Nov 2024"
     },
     "links": []
   },
@@ -248,18 +365,22 @@
     "ko": {
       "program": "원광대학교 SW벤처인재양성사업단",
       "title": "헬퍼 팀 — 웹 서비스 개발",
-      "summary": "프론트엔드와 백엔드를 연결하는 웹 서비스 개발 과제. 세부 서비스 주제는 보고서에서 확인되지 않았다.",
+      "summary": "프론트엔드와 백엔드를 연결하는 웹 서비스 개발 프로젝트.",
       "mentoring": "최소 요구조건부터 완성하도록 제안하고 GitHub Projects, REST API·Swagger, DB 테이블 설계와 정규화를 소개했다. UI 시나리오 점검과 백엔드 코드 리뷰도 진행했다.",
-      "result": "2024년 10~11월 멘토링 3회 완료 · 수상 여부 미확인",
-      "evidence": "멘토링 결과보고서 3회"
+      "evidence": "멘토링 결과보고서 3회",
+      "role": "프로젝트 멘토",
+      "work": "팀의 웹 서비스 기능과 UI 시나리오, 백엔드 코드 및 데이터베이스 구조를 검토했다.",
+      "period": "2024.10.22–11.22"
     },
     "en": {
       "program": "Wonkwang University SW Venture Talent Program",
       "title": "Helper team — web service development",
-      "summary": "A project integrating a web frontend and backend; the specific service topic is not stated in the reports.",
+      "summary": "A web service development project integrating a frontend and backend.",
       "mentoring": "I recommended completing the minimum requirements first, introduced GitHub Projects, REST APIs, Swagger and database normalization, and reviewed UI scenarios and backend code.",
-      "result": "Three mentoring sessions completed in October–November 2024; award status unverified",
-      "evidence": "Three mentoring reports"
+      "evidence": "Three mentoring reports",
+      "role": "Project mentor",
+      "work": "Reviewed service functions, UI scenarios, backend code and database structure.",
+      "period": "22 Oct–22 Nov 2024"
     },
     "links": []
   },
@@ -270,17 +391,21 @@
       "program": "스마트해상물류 ICT멘토링",
       "title": "YOLO 기반 해양 침적 쓰레기 검출",
       "summary": "수중 촬영 이미지를 이용해 타이어, 로프, 어망 등 해양 침적 쓰레기를 자동으로 인식하고 분류하는 객체 탐지 연구.",
-      "mentoring": "프로젝트 활동 기록과 논문 작성 초안이 남아 있다. 팀은 YOLOv5 기반 객체 검출을 연구했다. 논문 저자로 참여한 것은 아니며 세부 지도 내용은 확인된 자료 범위에서만 기록한다.",
-      "result": "ACK 2024 학술발표대회 논문 게재 · 수상 여부 미확인",
-      "evidence": "프로젝트 활동 자료, 논문 초안 및 공개 학술대회 논문집"
+      "mentoring": "스마트해상물류 ICT 프로젝트 멘토로 참여했다.",
+      "evidence": "개발 활동 자료 및 ACK 2024 공개 논문집",
+      "role": "프로젝트 멘토",
+      "work": "AI Hub 수중 이미지의 해양 침적 쓰레기 9개 범주를 대상으로 객체 탐지 모델을 학습·평가했다. YOLOv5 n/s/m/l/x 모델의 탐지 성능을 mAP 기준으로 비교했다.",
+      "result": "팀 연구 논문 ACK 2024 학술대회 논문집 게재."
     },
     "en": {
       "program": "Smart Maritime Logistics ICT Mentoring",
       "title": "YOLO-based marine debris detection",
       "summary": "Object detection research using underwater images to recognize and classify submerged debris such as tires, ropes and fishing nets.",
-      "mentoring": "Project activity records and a manuscript draft are on file. The team studied YOLOv5 object detection. I am not an author of the published paper; specific mentoring details remain to be verified.",
-      "result": "Paper published in ACK 2024 proceedings; award status unverified",
-      "evidence": "Project activity archive, manuscript draft and public conference proceedings"
+      "mentoring": "Served as the maritime ICT project mentor.",
+      "evidence": "Project activity materials and ACK 2024 proceedings",
+      "role": "Project mentor",
+      "work": "The team trained and evaluated detection models for nine categories of underwater debris in AI Hub images, comparing YOLOv5 n/s/m/l/x using mAP.",
+      "result": "The team's research paper appeared in the ACK 2024 proceedings."
     },
     "links": [
       [
@@ -288,6 +413,12 @@
         "ACK 2024 proceedings",
         "https://www.manuscriptlink.com/society/kips/conference/ack2024/file/downloadSoConfManuscript/abs/KIPS_C2024B0134#page=1"
       ]
+    ],
+    "stack": [
+      "YOLOv5",
+      "AI Hub underwater image dataset",
+      "mAP",
+      "Object detection"
     ]
   },
   {
@@ -296,18 +427,18 @@
     "ko": {
       "program": "한이음 ICT멘토링",
       "title": "고양이 질병 진단 프로젝트",
-      "summary": "반려묘의 질병 진단 문제를 다룬 ICT 과제. 세부 모델과 성능은 아직 검증하지 않았다.",
-      "mentoring": "프로젝트 멘토로 참여했다. 자세한 기술 내용은 최종보고서의 공개 가능 범위를 검토한 뒤 보완한다.",
-      "result": "최종보고서 보관 · 수상 여부 미확인",
-      "evidence": "프로젝트 최종보고서(개인 보관)"
+      "summary": "반려묘의 질병 진단을 지원하는 ICT 프로젝트.",
+      "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
+      "evidence": "프로젝트 최종보고서(개인 보관)",
+      "role": "프로젝트 멘토"
     },
     "en": {
       "program": "Hanium ICT Mentoring",
       "title": "Cat disease diagnosis project",
-      "summary": "An ICT project addressing cat disease diagnosis. Model details and performance are not confirmed.",
-      "mentoring": "I participated as project mentor. Technical details are not published until verified.",
-      "result": "Final report on file; award status unverified",
-      "evidence": "Project final report (private archive)"
+      "summary": "An ICT project exploring support for diagnosing diseases in cats.",
+      "mentoring": "Served as the Hanium ICT project mentor.",
+      "evidence": "Project final report (private archive)",
+      "role": "Project mentor"
     },
     "links": []
   },
@@ -316,19 +447,23 @@
     "year": 2023,
     "ko": {
       "program": "한이음 ICT멘토링",
-      "title": "Eat IT — AI IT 카드뉴스 플랫폼",
+      "title": "Eat IT — IT를 쉽게 먹다, AI IT 카드뉴스 플랫폼",
       "summary": "IT 분야의 정보를 카드뉴스 형식으로 쉽게 전달하는 AI 기반 플랫폼.",
-      "mentoring": "멘토로 참여했다. 공모전 평가 결과 통보와 최종보고서가 확인된다.",
+      "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
       "result": "지도팀 장려상 기록",
-      "evidence": "공모전 평가 안내 및 최종보고서"
+      "evidence": "공모전 평가 안내 및 최종보고서",
+      "role": "프로젝트 멘토",
+      "work": "IT 정보를 카드뉴스로 구성해 이용자가 기술 분야의 정보를 쉽게 읽을 수 있도록 하는 플랫폼을 기획·개발했다."
     },
     "en": {
       "program": "Hanium ICT Mentoring",
       "title": "Eat IT — AI-powered IT card news platform",
       "summary": "An AI-based platform presenting IT information in accessible card-news form.",
-      "mentoring": "I participated as project mentor. The competition evaluation notice and final report are on file.",
+      "mentoring": "Served as the Hanium ICT project mentor.",
       "result": "Team encouragement award recorded",
-      "evidence": "Competition evaluation notice and final report"
+      "evidence": "Competition evaluation notice and final report",
+      "role": "Project mentor",
+      "work": "Designed and developed a platform presenting technology information in easy-to-read card news."
     },
     "links": []
   },
@@ -337,19 +472,23 @@
     "year": 2023,
     "ko": {
       "program": "스마트해상물류 ICT멘토링",
-      "title": "영상 기반 불량 도장 검사",
-      "summary": "선박 도장 품질 검사에서 불량을 발견하는 데 영상 기술을 적용하는 프로젝트.",
-      "mentoring": "해상물류 ICT 프로젝트 멘토로 참여했다. 세부 모델과 성능은 확인하지 않은 상태라 기재하지 않았다.",
+      "title": "A/S — 이미지 인식 기반 도장 공정 품질 검사",
+      "summary": "조선업의 도장 품질 검사 인력 부족과 수동 검사 문제를 해결하기 위한 AI 기반 검사 앱.",
+      "mentoring": "스마트해상물류 ICT 프로젝트 멘토로 참여했다.",
       "result": "지도팀 장려상",
-      "evidence": "개발보고서 및 수상 기록"
+      "evidence": "개발보고서 및 수상 기록",
+      "role": "프로젝트 멘토",
+      "work": "부식·기포·균열·해양생물 부착 유형별 이미지 데이터를 수집·라벨링하고 Azure Custom Vision에서 정상·불량 판별 모델을 학습했다. Power Apps 화면과 Azure Blob Storage 이미지 업로드를 결합하고 OneDrive Excel에 이미지 URL과 판별 결과를 저장하도록 구성했다."
     },
     "en": {
       "program": "Smart Maritime Logistics ICT Mentoring",
-      "title": "Image-based coating defect inspection",
-      "summary": "A project applying image analysis to detect defects in marine coating quality inspection.",
-      "mentoring": "I participated as project mentor. Unverified model and performance details are not included.",
+      "title": "A/S — image recognition for coating quality inspection",
+      "summary": "An AI inspection app addressing staffing constraints and manual coating inspections in shipbuilding.",
+      "mentoring": "Served as the maritime ICT project mentor.",
       "result": "Team encouragement award",
-      "evidence": "Development report and award record"
+      "evidence": "Development report and award record",
+      "role": "Project mentor",
+      "work": "Collected and labeled images of corrosion, bubbles, cracks and biofouling, and trained an Azure Custom Vision model for normal/defective classification. The team connected a Power Apps interface with Azure Blob Storage uploads and OneDrive Excel storage of image URLs and predictions."
     },
     "links": [
       [
@@ -357,6 +496,14 @@
         "Official award archive",
         "https://www.usmac.or.kr/prog/award/kor/01/sub02_02_01/list.do"
       ]
+    ],
+    "stack": [
+      "Azure Custom Vision",
+      "Azure Blob Storage",
+      "Power Apps",
+      "OneDrive / Excel",
+      "Figma",
+      "GitHub"
     ]
   },
   {
@@ -364,26 +511,44 @@
     "year": 2023,
     "ko": {
       "program": "이브와 ICT멘토링",
-      "title": "질병 진단 프로젝트",
-      "summary": "질병 진단을 주제로 진행한 ICT 프로젝트. 관련 연구는 ACK 2023 학술대회에서 발표되었다.",
-      "mentoring": "프로젝트 멘토이자 관련 논문 공동저자로 참여했다. 임상적 성능이나 실제 사용 여부는 주장하지 않는다.",
-      "result": "ACK 2023 이브와 ICT멘토링 최우수상(공동저자)",
-      "evidence": "최종보고서 및 한국정보처리학회 수상자 명단"
+      "title": "인공지능을 이용한 질병 진단 시스템",
+      "summary": "QD-OLED 하이드로겔 저온 증폭 기술과 양자 CMOS 이미지 센서를 이용한 질병 진단 연구에 머신러닝을 접목한 프로젝트.",
+      "mentoring": "이브와 ICT멘토링 프로젝트 멘토로 참여하고 관련 논문을 공동 집필했다.",
+      "result": "ACK 2023 이브와 ICT멘토링 최우수상. 「QD-OLED와 양자 CMOS를 이용한 질병 진단 시스템」 논문 게재(공동저자).",
+      "evidence": "최종보고서 및 한국정보처리학회 수상자 명단",
+      "role": "프로젝트 멘토 · 논문 공동저자",
+      "work": "논문에서는 패턴 카트리지 이미지의 크기 조정·정규화 등 전처리, CNN 및 전이학습 기반 특징 추출, 웹 기반 분석 서비스 구조를 제안했다. 실험 및 성능 검증은 후속 연구 과제로 남았다.",
+      "stackLabel": "연구 기술"
     },
     "en": {
       "program": "Eve ICT Mentoring",
-      "title": "Disease diagnosis project",
-      "summary": "An ICT project on disease diagnosis, with related research presented at ACK 2023.",
-      "mentoring": "I participated as mentor and coauthor. This record does not claim clinical performance or deployment.",
-      "result": "ACK 2023 Best Award (Eve ICT Mentoring), coauthor",
-      "evidence": "Final report and academic society award list"
+      "title": "AI-based disease diagnosis system",
+      "summary": "A research project combining machine learning with QD-OLED hydrogel amplification and quantum CMOS imaging for disease diagnosis.",
+      "mentoring": "Mentored the Eve ICT project and coauthored the related paper.",
+      "result": "ACK 2023 Eve ICT Mentoring Best Award; coauthored the paper on disease diagnosis with QD-OLED and quantum CMOS.",
+      "evidence": "Final report and academic society award list",
+      "role": "Project mentor · paper coauthor",
+      "work": "The paper proposed image resizing and normalization, CNN and transfer-learning feature extraction, and a web-based analysis architecture. Experimental and performance validation remained future work.",
+      "stackLabel": "Research technologies"
     },
     "links": [
       [
         "ACK 2023 프로그램",
         "ACK 2023 program",
         "https://kips.or.kr/bbs/3303/8817#page=18"
+      ],
+      [
+        "논문 서지정보",
+        "Paper bibliographic record",
+        "https://koreascience.kr/article/CFKO202333854982264.page"
       ]
+    ],
+    "stack": [
+      "CNN",
+      "Transfer learning",
+      "Image preprocessing",
+      "QD-OLED",
+      "Quantum CMOS"
     ]
   },
   {
@@ -393,19 +558,29 @@
       "program": "IT여성기업인협회 AI·SW 실무 프로젝트",
       "title": "필기체 이미지 분류 시스템",
       "summary": "손으로 쓴 글자를 디지털 텍스트로 변환하기 위한 딥러닝 이미지 분류 프로젝트. 원래 과제명은 Azure Machine Learning 기반 이미지 분류 시스템이었다.",
-      "mentoring": "Python·딥러닝 기초 학습 및 한글 분류 모델 개발을 지도했다. 프로젝트는 Azure ML 활용을 검토했지만 GPU 제약으로 실제 사용하지 않았다.",
-      "result": "최종보고서·발표 영상 제출 확인 · 수상 여부 미확인",
-      "evidence": "중간보고서, 멘토링 활동보고서, 발표 제출 메일"
+      "mentoring": "Python·딥러닝 기초 학습 및 모델 개발을 지도했다. Azure Machine Learning 활용도 검토했지만 GPU 제약으로 실제 사용하지 않았다.",
+      "evidence": "중간보고서, 멘토링 활동보고서, 발표 제출 메일",
+      "role": "프로젝트 멘토",
+      "work": "필기체 이미지를 입력받는 웹 UI와 CNN 기반 문자 분류 모델을 설계하고 한글 필기체 분류 개발을 진행했다.",
+      "stackLabel": "중간보고서 개발 기술"
     },
     "en": {
       "program": "KIBWA AI & SW Practical Projects",
       "title": "Handwriting image classification system",
       "summary": "A deep learning project to recognize handwritten characters. Its original title was Azure Machine Learning-based image classification system.",
-      "mentoring": "I guided Python and deep learning study and Korean character classification. Azure ML was considered, but GPU constraints prevented its actual use.",
-      "result": "Final report and presentation video submitted; award status unverified",
-      "evidence": "Interim report, mentoring logs and presentation submission email"
+      "mentoring": "Guided Python and deep learning fundamentals and model development. Azure ML was considered but not used due to GPU constraints.",
+      "evidence": "Interim report, mentoring logs and presentation submission email",
+      "role": "Project mentor",
+      "work": "Designed a web UI for handwriting image input and a CNN classifier, with development focused on Korean handwritten characters.",
+      "stackLabel": "Development technologies in interim report"
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "Python",
+      "CNN",
+      "Visual Studio Code",
+      "GitHub"
+    ]
   },
   {
     "slug": "2023-housing-recommendation",
@@ -415,18 +590,37 @@
       "title": "개인 맞춤형 주거 지역 추천 서비스",
       "summary": "가격뿐 아니라 교통, 안전, 생활 편의시설 등을 고려해 개인 선호에 맞는 지역을 추천하고 지도·대시보드로 보여주는 웹 서비스.",
       "mentoring": "데이터 수집, 프론트엔드, 백엔드 및 추천 알고리즘으로 나눈 팀 작업의 진행을 함께 점검했다.",
-      "result": "최종보고서 제출 및 지도팀 수상 기록",
-      "evidence": "중간보고서, 활동보고서 및 수상 확인"
+      "evidence": "중간보고서, 수상 기록 및 특허 출원 통지서",
+      "role": "프로젝트 멘토",
+      "work": "공공데이터를 수집하고 결측치·이상치를 정리해 지역별 특성을 벡터화했다. 지식 기반 추천 모델을 샘플 데이터로 검증하고, 협업 필터링과 결합하는 하이브리드 추천 구조를 설계했다. React·Power BI 지도와 통계 대시보드, Node.js REST API, 챗봇을 구성하는 과제를 진행했다.",
+      "result": "지도팀 수상. 「개인 맞춤형 주거 지역 추천 시스템」 공동 특허 출원(2023.12.19, 10-2023-0186077).",
+      "period": "2023.06.01–12.01",
+      "stackLabel": "중간보고서 개발 환경"
     },
     "en": {
       "program": "KIBWA AI & SW Practical Projects",
       "title": "Personalized neighborhood recommendation service",
       "summary": "A web service to recommend neighborhoods based on personal preferences such as transport, safety and amenities, with map and dashboard views.",
       "mentoring": "I reviewed the team's progress across data collection, frontend, backend and the recommendation algorithm.",
-      "result": "Final report submitted; team award recorded",
-      "evidence": "Interim report, activity logs and award confirmation"
+      "evidence": "Interim report, award record and patent filing notification",
+      "role": "Project mentor",
+      "work": "The team collected public datasets, handled missing values and outliers and vectorized neighborhood attributes. It tested a knowledge-based recommender on sample data and designed a hybrid with collaborative filtering. The project covered React and Power BI maps and dashboards, Node.js REST APIs and a chatbot.",
+      "result": "Team award; jointly filed a Korean patent application for a personalized residential area recommendation system (19 Dec 2023, 10-2023-0186077).",
+      "period": "1 Jun–1 Dec 2023",
+      "stackLabel": "Development environment in interim report"
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "Python",
+      "pandas",
+      "NumPy",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Power BI",
+      "Power Virtual Agents"
+    ]
   },
   {
     "slug": "2023-azure-python-oss",
@@ -435,17 +629,19 @@
       "program": "오픈소스 컨트리뷰션 아카데미",
       "title": "Azure 클라우드 Python 오픈소스 SDK 도구 및 문서",
       "summary": "Azure Python 개발 경험에 필요한 오픈소스 SDK, 도구와 문서에 기여하는 프로젝트.",
-      "mentoring": "공동 멘토로 참여해 중간보고를 리뷰하고 참가자 선발·활동보고서 작성을 함께 진행했다.",
-      "result": "팀 결과보고서 제출 완료 · 수상 여부 미확인",
-      "evidence": "운영사무국 결과보고서 안내와 공식 멘토 소개"
+      "mentoring": "참가자 선발과 중간보고 리뷰를 진행하고, Azure App Service의 Web App 및 Function App을 소개했다. 참가자별 기여 진행 상황과 최종 데모를 점검했다.",
+      "evidence": "운영사무국 결과보고서 안내와 공식 멘토 소개",
+      "role": "공동 멘토",
+      "work": "Azure 클라우드 Python SDK·개발 도구·문서에 기여하는 오픈소스 프로젝트."
     },
     "en": {
       "program": "Open Source Contribution Academy",
       "title": "Azure cloud Python open source SDK tools and documentation",
       "summary": "An open source contribution project focused on Azure Python SDKs, tools and documentation.",
-      "mentoring": "As a co-mentor, I reviewed interim reports and helped select participants and prepare activity reports.",
-      "result": "Team final report submitted; award status unverified",
-      "evidence": "Organizer's final report notice and official mentor guide"
+      "mentoring": "Helped select contributors, reviewed interim reports, introduced Azure App Service Web Apps and Function Apps, and reviewed participant progress and final demos.",
+      "evidence": "Organizer's final report notice and official mentor guide",
+      "role": "Co-mentor",
+      "work": "Open source contribution work covering Azure Python SDKs, developer tools and documentation."
     },
     "links": [
       [
@@ -453,6 +649,14 @@
         "Official mentor guide",
         "https://www.oss.kr/storage/app/public/editor/71/5d/20230602102834d1cb515badb9d71bb8141687b60bc2858b394757.pdf#page=24"
       ]
+    ],
+    "stack": [
+      "Python",
+      "Azure SDK",
+      "Azure App Service",
+      "Azure Functions",
+      "Git",
+      "GitHub"
     ]
   },
   {
@@ -462,19 +666,28 @@
       "program": "오픈소스 컨트리뷰션 아카데미",
       "title": "Azure SDK·Python 도구 오픈소스 기여",
       "summary": "Azure SDK와 Python 개발 도구, 문서에 기여하는 활동.",
-      "mentoring": "오픈소스 기여 프로젝트 멘토로 참여했다. 연도별 세부 기여 항목은 추가 확인 후 기록한다.",
+      "mentoring": "Azure SDK·Python 도구 오픈소스 기여 프로젝트 멘토로 참여했다.",
       "result": "지도팀 장려상(정보통신산업진흥원장상)",
-      "evidence": "수상 증빙 및 활동 기록"
+      "evidence": "수상 증빙 및 활동 기록",
+      "role": "프로젝트 멘토",
+      "work": "Azure Python SDK 및 개발 도구의 오픈소스 기여 활동."
     },
     "en": {
       "program": "Open Source Contribution Academy",
       "title": "Azure SDK and Python tooling contributions",
       "summary": "An open source contribution project around Azure SDKs, Python development tools and documentation.",
-      "mentoring": "I participated as a project mentor; individual contributions for this year are not yet verified.",
+      "mentoring": "Mentored contributors working on Azure SDK and Python tooling.",
       "result": "Team encouragement award (NIPA President's Award)",
-      "evidence": "Award evidence and activity record"
+      "evidence": "Award evidence and activity record",
+      "role": "Project mentor",
+      "work": "Open source contribution activity for the Azure Python SDK and development tools."
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "Python",
+      "Azure SDK",
+      "GitHub"
+    ]
   },
   {
     "slug": "2022-connectogram",
@@ -482,25 +695,46 @@
     "ko": {
       "program": "군장병 공개SW 온라인 해커톤",
       "title": "커넥토그램 (Connectogram)",
-      "summary": "군장병 팀이 개발한 대시보드 프로젝트. 공개된 참가 후기에 개발과 시연 과정이 남아 있다.",
-      "mentoring": "ACOC 팀의 기술 멘토로 참여했다.",
+      "summary": "사이버 자산의 네트워크 연결과 이상 징후를 시각화해 관제 및 분석 업무를 지원하는 대시보드 프로젝트.",
+      "mentoring": "2022 군장병 공개SW 해커톤 ACOC 팀의 기술 멘토로 참여했다.",
       "result": "지도팀 육군참모총장상 · 멘토 개인 감사장",
-      "evidence": "감사장 및 참가자 회고"
+      "evidence": "감사장, 참가자 프로젝트 소개·회고 및 공식 공개 저장소",
+      "role": "기술 멘토",
+      "work": "클라이언트에서 연결 데이터를 수집해 서버에 전달하고, 자산별 통신 기록을 그래프로 시각화했다. 자산 상태 대시보드, 위협 분석, 지도 및 보고서, 가입 승인과 로그인 기능을 구현했다.",
+      "period": "2022.09–11"
     },
     "en": {
       "program": "Military Open Source Software Online Hackathon",
       "title": "Connectogram",
-      "summary": "A dashboard project built by a military service-member team, with its development and demonstration documented in a public retrospective.",
-      "mentoring": "I served as the ACOC team's technical mentor.",
+      "summary": "A dashboard project supporting monitoring and analysis of cyber assets through network connection visualization.",
+      "mentoring": "Served as the ACOC team's technical mentor during the 2022 military open source hackathon.",
       "result": "Army Chief of Staff Award (team); personal letter of appreciation",
-      "evidence": "Letter of appreciation and participant retrospective"
+      "evidence": "Letter of appreciation, participant project page and retrospective, and public repository",
+      "role": "Technical mentor",
+      "work": "The team collected connection data from a client and sent it to a server, visualized asset communications, and implemented asset dashboards, threat analysis, maps, reports, signup approval and login.",
+      "period": "Sep–Nov 2022"
     },
     "links": [
       [
         "참가자 회고",
         "Participant retrospective",
         "https://kbhetrr.dev/blog/2022-osam-hackathon/"
+      ],
+      [
+        "GitHub — 팀 저장소",
+        "GitHub — team repository",
+        "https://github.com/osamhack2022/WEB_Connectogram_ACOC"
+      ],
+      [
+        "프로젝트 소개",
+        "Project overview",
+        "https://kbhetrr.dev/project/connectogram/"
       ]
+    ],
+    "stack": [
+      "React",
+      "Node.js",
+      "Python"
     ]
   },
   {
@@ -508,21 +742,42 @@
     "year": 2022,
     "ko": {
       "program": "IT여성기업인협회 AI·SW 실무 프로젝트",
-      "title": "AI 얼굴인식 프로젝트",
-      "summary": "얼굴 인식에 인공지능 기술을 적용한 실무 프로젝트.",
-      "mentoring": "팀을 지도했다. 얼굴 데이터, 개인 식별 자료 및 미확인 성능은 공개하지 않는다.",
-      "result": "지도팀 동상",
-      "evidence": "수상 증빙 및 프로젝트 활동 기록"
+      "title": "OpenCV·Azure 기반 얼굴 인식 웹 앱",
+      "summary": "OpenCV로 입력 이미지에서 얼굴을 검출하는 웹 애플리케이션을 개발했다.",
+      "mentoring": "Python 웹 개발, GitHub 협업, Azure App Service 배포와 OpenCV 이미지 처리 실습을 지도했다.",
+      "result": "지도팀 동상.",
+      "evidence": "팀 최종 발표자료 및 수상 증빙",
+      "role": "프로젝트 멘토",
+      "work": "Django 기반 웹 화면에 OpenCV Haar Cascade 얼굴 검출을 연결했다. Azure Web App 배포와 GitHub 공동 작업을 학습하고 기능 테스트를 진행했다.",
+      "period": "2022.09–12"
     },
     "en": {
       "program": "KIBWA AI & SW Practical Projects",
-      "title": "AI facial recognition project",
-      "summary": "A practical project applying AI to face recognition.",
-      "mentoring": "I mentored the team. Facial data, personal identifiers and unverified performance are not published.",
-      "result": "Team Bronze Award",
-      "evidence": "Award evidence and activity record"
+      "title": "OpenCV and Azure face detection web app",
+      "summary": "The team developed a web application detecting faces in input images with OpenCV.",
+      "mentoring": "Guided Python web development, GitHub collaboration, Azure App Service deployment and OpenCV image processing.",
+      "result": "Team Bronze Award.",
+      "evidence": "Final team presentation and award evidence",
+      "role": "Project mentor",
+      "work": "Connected OpenCV Haar Cascade face detection to a Django web interface, practiced Azure Web App deployment and GitHub collaboration, and tested the application.",
+      "period": "Sep–Dec 2022"
     },
-    "links": []
+    "links": [
+      [
+        "GitHub — 팀 저장소",
+        "GitHub — team repository",
+        "https://github.com/Solver6th/FaceRecognition"
+      ]
+    ],
+    "stack": [
+      "Python",
+      "Django",
+      "OpenCV",
+      "Haar Cascade",
+      "Azure App Service",
+      "HTML",
+      "GitHub"
+    ]
   },
   {
     "slug": "2021-azure-python-oss",
@@ -531,19 +786,25 @@
       "program": "오픈소스 컨트리뷰션 아카데미",
       "title": "Azure Python 오픈소스 기여",
       "summary": "Azure Python 생태계에 기여하는 오픈소스 프로젝트.",
-      "mentoring": "프로젝트 멘토로 참여했다. 세부 기여 항목 및 결과는 추가 확인이 필요하다.",
-      "result": "멘토링 활동 기록 확인",
-      "evidence": "연도별 활동 자료"
+      "mentoring": "Azure Python 생태계의 오픈소스 기여 프로젝트 멘토로 참여했다.",
+      "evidence": "연도별 활동 자료",
+      "role": "프로젝트 멘토",
+      "work": "Azure Python SDK 및 개발 도구의 오픈소스 기여 활동."
     },
     "en": {
       "program": "Open Source Contribution Academy",
       "title": "Azure Python open source contributions",
       "summary": "An open source project for the Azure Python ecosystem.",
-      "mentoring": "I participated as project mentor. Specific contributions and results remain to be verified.",
-      "result": "Mentoring activity documented",
-      "evidence": "Yearly activity archive"
+      "mentoring": "Mentored an open source contribution project in the Azure Python ecosystem.",
+      "evidence": "Yearly activity archive",
+      "role": "Project mentor",
+      "work": "Open source contribution activity for the Azure Python SDK and development tools."
     },
-    "links": []
+    "links": [],
+    "stack": [
+      "Python",
+      "Azure SDK"
+    ]
   },
   {
     "slug": "2021-remote-cat-butler",
@@ -552,17 +813,19 @@
       "program": "성균관대학교 S-HERO",
       "title": "Remote Cat Butler 305",
       "summary": "반려묘 돌봄을 원격으로 지원하는 주제의 산학 프로젝트.",
-      "mentoring": "산업체 멘토로 참여했다. 지도 세부 내용은 확인된 자료 범위를 넘어 기재하지 않는다.",
+      "mentoring": "성균관대학교 S-HERO 산학 프로젝트의 산업체 멘토로 참여했다.",
       "result": "지도팀 금상",
-      "evidence": "산학 활동 및 수상 증빙"
+      "evidence": "산학 활동 및 수상 증빙",
+      "role": "산업체 멘토"
     },
     "en": {
       "program": "Sungkyunkwan University S-HERO",
       "title": "Remote Cat Butler 305",
       "summary": "An industry-linked project focused on remotely supporting cat care.",
-      "mentoring": "I participated as an industry mentor; unverified mentoring details are not included.",
+      "mentoring": "Served as an industry mentor in the university's S-HERO project.",
       "result": "Team Gold Award",
-      "evidence": "Industry mentoring and award evidence"
+      "evidence": "Industry mentoring and award evidence",
+      "role": "Industry mentor"
     },
     "links": []
   },
@@ -573,24 +836,50 @@
       "program": "오픈소스 컨트리뷰톤",
       "title": "SQLAlchemy / SQLAlchemy-HANA",
       "summary": "Python ORM과 SAP HANA 데이터베이스 연동 오픈소스에 기여하는 프로젝트.",
-      "mentoring": "팀의 기여 활동을 지도했다. 참가자 회고에는 SQLAlchemy Korea 커뮤니티 운영에 대한 조언도 기록되어 있다.",
+      "mentoring": "참가자 15명을 대상으로 개발환경 구성부터 SQLite·SQLAlchemy Core, HANA ORM 예제, 팀별 쿼리 문제와 pytest 테스트까지 지도했다. PR 경험을 나누고 SQLAlchemy Korea 커뮤니티 운영도 제안했다.",
       "result": "지도팀 가비아 기업후원상",
-      "evidence": "운영사무국 평가 결과 및 참가자 회고"
+      "evidence": "참가자 결과보고서, 운영사무국 평가 및 공개 회고",
+      "role": "대표 멘토",
+      "work": "SQLAlchemy Core와 ORM, HANA dialect를 실습하고 데이터베이스 연결·쿼리·테스트 환경을 구성했다. 참가자가 오픈소스 코드와 개선할 이슈를 탐색하고 PR 제출에 도전했다.",
+      "period": "2020.07–09"
     },
     "en": {
       "program": "Open Source Contributhon",
       "title": "SQLAlchemy / SQLAlchemy-HANA",
       "summary": "An open source contribution project involving Python ORM and SAP HANA database integration.",
-      "mentoring": "I mentored contributions. A participant's retrospective also recalls my suggestion to operate a SQLAlchemy Korea community.",
+      "mentoring": "Mentored 15 participants through environment setup, SQLite and SQLAlchemy Core, HANA ORM exercises, team query challenges and pytest. Shared PR experiences and suggested a SQLAlchemy Korea community.",
       "result": "Gabia corporate sponsor award (team)",
-      "evidence": "Organizer's evaluation result and participant retrospective"
+      "evidence": "Participant final reports, organizer evaluation and public retrospective",
+      "role": "Lead mentor",
+      "work": "Participants practiced SQLAlchemy Core, ORM and the HANA dialect, set up database connections and tests, explored upstream code and attempted pull requests.",
+      "period": "Jul–Sep 2020"
     },
     "links": [
       [
         "참가자 회고",
         "Participant retrospective",
         "https://paikend.medium.com/good-bye-2020-6cb53d75219a"
+      ],
+      [
+        "GitHub — SQLAlchemy",
+        "GitHub — SQLAlchemy",
+        "https://github.com/sqlalchemy/sqlalchemy"
+      ],
+      [
+        "GitHub — SQLAlchemy-HANA",
+        "GitHub — SQLAlchemy-HANA",
+        "https://github.com/SAP/sqlalchemy-hana"
       ]
+    ],
+    "stack": [
+      "Python",
+      "SQLAlchemy Core / ORM",
+      "SQLAlchemy-HANA",
+      "SQLite",
+      "SAP HANA",
+      "pytest",
+      "Git",
+      "GitHub"
     ]
   }
 ]

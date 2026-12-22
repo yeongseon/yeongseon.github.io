@@ -14,7 +14,10 @@ def render_mentoring_projects(site, urls):
     for project in projects:
         assert re.fullmatch(r"[0-9]{4}-[a-z0-9-]+", project["slug"])
         assert all(project[lang][field] for lang in ("ko", "en")
-                   for field in ("program", "title", "summary", "mentoring", "result", "evidence"))
+                   for field in ("program", "title", "summary", "role", "evidence"))
+        assert all(bool(project["ko"].get(field)) == bool(project["en"].get(field))
+                   for field in ("work", "mentoring", "result", "period"))
+        assert all(len(link) == 3 and link[2].startswith("https://") for link in project.get("links", []))
     for lang in ("en", "ko"):
         ko = lang == "ko"
         prefix = "ko/" if ko else ""
@@ -28,15 +31,19 @@ def render_mentoring_projects(site, urls):
         footer = re.search(r"<footer\b.*?</footer>", template, re.S).group()
         labels = {
             "archive": "멘토링 프로젝트 기록" if ko else "Mentoring project archive",
-            "heading": "프로젝트에서 다룬 문제" if ko else "The problem",
-            "mentoring": "멘토링 기록" if ko else "Mentoring",
-            "result": "활동 결과" if ko else "Outcome",
-            "sources": "확인 자료" if ko else "Evidence",
+            "heading": "프로젝트 설명" if ko else "Project overview",
+            "stack": "기술 스택" if ko else "Technology stack",
+            "work": "프로젝트 수행 내용" if ko else "Project work",
+            "role": "역할" if ko else "Role",
+            "github": "GitHub 저장소" if ko else "GitHub repositories",
+            "mentoring": "멘토링 수행 내용" if ko else "My mentoring role",
+            "result": "성과" if ko else "Outcomes",
+            "sources": "관련 자료" if ko else "Related evidence",
             "home": "멘토링" if ko else "Mentoring",
             "all": "전체 프로젝트 보기" if ko else "All projects",
             "awards": "수상 기록" if ko else "Awards",
             "contact": "멘토링 문의" if ko else "Mentoring inquiries",
-            "intro": "수상 여부와 관계없이 프로젝트를 기록합니다. 확인된 결과와 멘토링 내용을 구분하고, 개인 보관 자료는 학생 개인정보 보호를 위해 공개하지 않습니다." if ko else "A record of projects regardless of awards. Documented outcomes and mentoring are distinguished; private source materials are not published to protect participants.",
+            "intro": "수상 여부와 관계없이 함께 진행한 프로젝트를 기록합니다. 팀의 개발 내용과 제가 수행한 멘토링, 확인된 성과를 구분해 정리했습니다." if ko else "Projects I have mentored, regardless of awards. Team development, my role, and documented outcomes are recorded separately.",
         }
 
         def page(route, title, description, body):
@@ -76,14 +83,28 @@ def render_mentoring_projects(site, urls):
         for p in projects:
             q = p[lang]
             route = archive + p["slug"] + "/"
-            rows.append(f'<div class="line"><time>{p["year"]}</time><div><strong><a href="{route}">{escape(q["title"])}</a></strong><small>{escape(q["program"])} · {escape(q["result"])}</small></div></div>')
+            metadata = " · ".join(filter(None, (q["program"], q.get("result"))))
+            rows.append(f'<div class="line"><time>{p["year"]}</time><div><strong><a href="{route}">{escape(q["title"])}</a></strong><small>{escape(metadata)}</small></div></div>')
             title = q["title"]
-            body = breadcrumb(True) + f'<div class="detail-hero"><div class="entry-year">{p["year"]} · {escape(q["program"])}</div><h1>{escape(title)}</h1><p>{escape(q["summary"])}</p></div>'
-            body += heading(labels["mentoring"], q["mentoring"]) + heading(labels["result"], q["result"])
+            period = escape(q.get("period", str(p["year"])))
+            body = breadcrumb(True) + f'<div class="detail-hero"><div class="entry-year">{period} · {escape(q["program"])}</div><h1>{escape(title)}</h1><p>{escape(q["summary"])}</p><p><strong>{labels["role"]}:</strong> {escape(q["role"])}</p></div>'
+            if p.get("stack"):
+                body += heading(q.get("stackLabel", labels["stack"]), " · ".join(p["stack"]))
+            if q.get("work"):
+                body += heading(labels["work"], q["work"])
+            if q.get("mentoring"):
+                body += heading(labels["mentoring"], q["mentoring"])
+            if q.get("result"):
+                body += heading(labels["result"], q["result"])
+            github = [link for link in p.get("links", []) if link[2].startswith("https://github.com/")]
+            other = [link for link in p.get("links", []) if link not in github]
+            def link_list(items):
+                return "".join(f'<p><a href="{escape(url, quote=True)}">{escape(kt if ko else et)} ↗</a></p>' for kt, et, url in items)
+            if github:
+                body += f'<div class="detail-heading"><h2>{labels["github"]}</h2></div><div class="lead-copy">{link_list(github)}</div>'
             body += heading(labels["sources"], q["evidence"])
-            if p.get("links"):
-                links = "".join(f'<p><a href="{escape(url, quote=True)}">{escape(kt if ko else et)} ↗</a></p>' for kt,et,url in p["links"])
-                body += f'<div class="lead-copy">{links}</div>'
+            if other:
+                body += f'<div class="lead-copy">{link_list(other)}</div>'
             body += f'<div class="detail-bottom"><div><a href="{archive}">{labels["all"]} →</a> · <a href="{root}records/">{labels["awards"]}</a></div><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
             page(route, title, q["program"]+" · "+q["summary"], body)
 

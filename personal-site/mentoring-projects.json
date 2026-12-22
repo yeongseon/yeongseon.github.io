@@ -31,6 +31,32 @@
     ]
   },
   {
+    "slug": "2026-shipyard-confined-space-monitoring",
+    "year": 2026,
+    "ko": {
+      "program": "스마트해운물류×ICT 멘토링",
+      "title": "IoT 센서 시계열 분석 및 3D 디지털 트윈 기반 조선소 밀폐공간 모니터링 시스템",
+      "summary": "IoT 센서의 시계열 데이터와 3D 디지털 트윈을 활용해 조선소 밀폐공간 상태를 모니터링하는 것을 목표로 한 프로젝트.",
+      "role": "프로젝트 멘토",
+      "evidence": "2026년 스마트해운물류×ICT 멘토링 프로젝트 개설심의 결과(26_HP015). 최종 수행 결과는 확인되지 않았습니다.",
+      "stackLabel": "개설 계획의 기술 주제"
+    },
+    "en": {
+      "program": "Smart Shipping & Logistics × ICT Mentoring",
+      "title": "Shipyard confined-space monitoring with IoT time-series analysis and a 3D digital twin",
+      "summary": "A project aiming to monitor confined spaces in shipyards using IoT sensor time-series data and a 3D digital twin.",
+      "role": "Project mentor",
+      "evidence": "2026 Smart Shipping & Logistics × ICT project approval notice (26_HP015). Final implementation outcomes have not been verified.",
+      "stackLabel": "Technology topics in the project proposal"
+    },
+    "links": [],
+    "stack": [
+      "IoT sensors",
+      "Time-series analysis",
+      "3D digital twin"
+    ]
+  },
+  {
     "slug": "2025-moorisense",
     "year": 2025,
     "ko": {

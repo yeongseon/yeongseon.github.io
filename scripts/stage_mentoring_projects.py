@@ -31,6 +31,7 @@ def render_mentoring_projects(site, urls):
         footer = re.search(r"<footer\b.*?</footer>", template, re.S).group()
         labels = {
             "archive": "멘토링 프로젝트 기록" if ko else "Mentoring project archive",
+            "seo_archive": "SW·AI 프로젝트 멘토링 사례" if ko else "Software & AI Project Mentoring Case Studies",
             "heading": "프로젝트 설명" if ko else "Project overview",
             "stack": "기술 스택" if ko else "Technology stack",
             "work": "프로젝트 수행 내용" if ko else "Project work",
@@ -42,7 +43,7 @@ def render_mentoring_projects(site, urls):
             "home": "멘토링" if ko else "Mentoring",
             "all": "전체 프로젝트 보기" if ko else "All projects",
             "awards": "수상 기록" if ko else "Awards",
-            "contact": "멘토링 문의" if ko else "Mentoring inquiries",
+            "contact": "프로젝트 멘토링 제안" if ko else "Propose project mentoring",
             "intro": "수상 여부와 관계없이 함께 진행한 프로젝트를 기록합니다. 팀의 개발 내용과 제가 수행한 멘토링, 확인된 성과를 구분해 정리했습니다." if ko else "Projects I have mentored, regardless of awards. Team development, my role, and documented outcomes are recorded separately.",
         }
 
@@ -106,11 +107,11 @@ def render_mentoring_projects(site, urls):
             if other:
                 body += f'<div class="lead-copy">{link_list(other)}</div>'
             body += f'<div class="detail-bottom"><div><a href="{archive}">{labels["all"]} →</a> · <a href="{root}records/">{labels["awards"]}</a></div><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
-            page(route, title, q["program"]+" · "+q["summary"], body)
+            page(route, title + (" · 프로젝트 멘토링" if ko else " · Project Mentoring"), q["program"]+" · "+q["summary"], body)
 
         body = breadcrumb() + f'<div class="detail-hero"><h1>{labels["archive"]}</h1><p>{labels["intro"]}</p></div><div class="archive-list year-list">{"".join(rows)}</div>'
         body += f'<div class="detail-bottom"><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
-        page(archive, labels["archive"], labels["intro"], body)
+        page(archive, labels["seo_archive"], labels["intro"] + (" 한이음 ICT, 스마트해운물류, 오픈소스 등 프로젝트별 기술과 수행 내용을 살펴보세요." if ko else " Explore Hanium ICT, maritime logistics and open-source projects with their technical and mentoring records."), body)
         # A project archive link is added below the existing featured projects, without
         # replacing the existing education content or changing the homepage design.
         marker = '<div class="archive-list year-list">'

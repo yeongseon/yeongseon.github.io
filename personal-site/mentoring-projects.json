@@ -264,6 +264,33 @@
     "links": []
   },
   {
+    "slug": "2024-marine-debris-detection",
+    "year": 2024,
+    "ko": {
+      "program": "스마트해상물류 ICT멘토링",
+      "title": "YOLO 기반 해양 침적 쓰레기 검출",
+      "summary": "수중 촬영 이미지를 이용해 타이어, 로프, 어망 등 해양 침적 쓰레기를 자동으로 인식하고 분류하는 객체 탐지 연구.",
+      "mentoring": "프로젝트 활동 기록과 논문 작성 초안이 남아 있다. 팀은 YOLOv5 기반 객체 검출을 연구했다. 논문 저자로 참여한 것은 아니며 세부 지도 내용은 확인된 자료 범위에서만 기록한다.",
+      "result": "ACK 2024 학술발표대회 논문 게재 · 수상 여부 미확인",
+      "evidence": "프로젝트 활동 자료, 논문 초안 및 공개 학술대회 논문집"
+    },
+    "en": {
+      "program": "Smart Maritime Logistics ICT Mentoring",
+      "title": "YOLO-based marine debris detection",
+      "summary": "Object detection research using underwater images to recognize and classify submerged debris such as tires, ropes and fishing nets.",
+      "mentoring": "Project activity records and a manuscript draft are on file. The team studied YOLOv5 object detection. I am not an author of the published paper; specific mentoring details remain to be verified.",
+      "result": "Paper published in ACK 2024 proceedings; award status unverified",
+      "evidence": "Project activity archive, manuscript draft and public conference proceedings"
+    },
+    "links": [
+      [
+        "ACK 2024 논문집",
+        "ACK 2024 proceedings",
+        "https://www.manuscriptlink.com/society/kips/conference/ack2024/file/downloadSoConfManuscript/abs/KIPS_C2024B0134#page=1"
+      ]
+    ]
+  },
+  {
     "slug": "2023-cat-disease",
     "year": 2023,
     "ko": {

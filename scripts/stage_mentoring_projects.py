@@ -1,0 +1,98 @@
+"""Render the bilingual mentoring archive from verified, privacy-safe records."""
+import json
+import re
+from html import escape
+from pathlib import Path
+from urllib.parse import urljoin
+
+BASE = "https://yeongseon.dev/"
+RECORDS = Path(__file__).resolve().parent.parent / "personal-site" / "mentoring-projects.json"
+
+def render_mentoring_projects(site, urls):
+    projects = json.loads(RECORDS.read_text(encoding="utf-8"))
+    assert len({p["slug"] for p in projects}) == len(projects)
+    for project in projects:
+        assert re.fullmatch(r"[0-9]{4}-[a-z0-9-]+", project["slug"])
+        assert all(project[lang][field] for lang in ("ko", "en")
+                   for field in ("program", "title", "summary", "mentoring", "result", "evidence"))
+    for lang in ("en", "ko"):
+        ko = lang == "ko"
+        prefix = "ko/" if ko else ""
+        root = "/" + prefix
+        edu = root + "education/"
+        archive = edu + "projects/"
+        template_path = site / prefix / "education/index.html"
+        template = template_path.read_text(encoding="utf-8")
+        head = template.split("</head>", 1)[0]
+        header = re.search(r"<header>.*?</header>", template, re.S).group()
+        footer = re.search(r"<footer\b.*?</footer>", template, re.S).group()
+        labels = {
+            "archive": "멘토링 프로젝트 기록" if ko else "Mentoring project archive",
+            "heading": "프로젝트에서 다룬 문제" if ko else "The problem",
+            "mentoring": "멘토링 기록" if ko else "Mentoring",
+            "result": "활동 결과" if ko else "Outcome",
+            "sources": "확인 자료" if ko else "Evidence",
+            "home": "멘토링" if ko else "Mentoring",
+            "all": "전체 프로젝트 보기" if ko else "All projects",
+            "awards": "수상 기록" if ko else "Awards",
+            "contact": "멘토링 문의" if ko else "Mentoring inquiries",
+            "intro": "수상 여부와 관계없이 프로젝트를 기록합니다. 확인된 결과와 멘토링 내용을 구분하고, 개인 보관 자료는 학생 개인정보 보호를 위해 공개하지 않습니다." if ko else "A record of projects regardless of awards. Documented outcomes and mentoring are distinguished; private source materials are not published to protect participants.",
+        }
+
+        def page(route, title, description, body):
+            target = BASE.rstrip("/") + route
+            en_route = route.removeprefix("/ko") if ko else route
+            ko_route = "/ko" + en_route
+            safe_title = escape(title + (" | 최영선" if ko else " | Yeongseon Choe"), quote=True)
+            desc = escape(description, quote=True)
+            h = re.sub(r"<title>.*?</title>", lambda _: f"<title>{safe_title}</title>", head, flags=re.S)
+            for attr, value in [("name", "description"), ("property", "og:description"), ("property", "og:title"), ("property", "og:url")]:
+                content = safe_title if value == "og:title" else target if value == "og:url" else desc
+                h = re.sub(rf'(<meta {attr}="{re.escape(value)}" content=")[^"]*(">)', lambda m: m[1]+content+m[2], h)
+            h = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', lambda m: m[1]+target+m[2], h)
+            for locale, r in [("en", en_route), ("ko", ko_route), ("x-default", en_route)]:
+                h = re.sub(rf'(<link rel="alternate" hreflang="{locale}" href=")[^"]*(">)',
+                           lambda m: m[1]+BASE.rstrip("/")+r+m[2], h)
+            # Keep the existing site's type, spacing, and breakpoints; long project titles
+            # need a narrower size than the one-word section title.
+            h += '<style>.mentoring-project .detail-hero{display:block}.mentoring-project.detail-rich .detail-hero h1{font-size:clamp(32px,4.6vw,62px);letter-spacing:-.05em;overflow-wrap:anywhere;margin:0 0 18px}.mentoring-project.detail-rich .detail-hero p{max-width:880px}.mentoring-project .detail-top{flex-wrap:wrap}.mentoring-project .year-list .line strong a{overflow-wrap:anywhere}.mentoring-project .year-list .line small{overflow-wrap:anywhere}</style>'
+            nav = re.sub(r'href="([^"]+)"', lambda m: 'href="'+urljoin(edu,m[1])+'"', header)
+            nav = re.sub(r'(<a class="lang-toggle"[^>]*href=")[^"]*(")', lambda m: m[1]+(en_route if ko else ko_route)+m[2], nav)
+            html = h+"</head><body><div class=\"wrap\">"+nav+'<main><section class="detail detail-rich standalone mentoring-project">'+body+"</section></main>"+footer+"</div></body></html>"
+            path = site / route.lstrip("/") / "index.html"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(html, encoding="utf-8")
+            urls.append(target)
+
+        def heading(title, content):
+            return f'<div class="detail-heading"><h2>{escape(title)}</h2></div><div class="lead-copy"><p>{escape(content)}</p></div>'
+
+        def breadcrumb(detail=False):
+            return (f'<div class="detail-top"><a class="back" href="{edu}">{labels["home"]}</a>'
+                    + (f'<span>/</span><a class="back" href="{archive}">{labels["archive"]}</a>' if detail else f'<span>/</span><span>{labels["archive"]}</span>')
+                    + "</div>")
+
+        rows = []
+        for p in projects:
+            q = p[lang]
+            route = archive + p["slug"] + "/"
+            rows.append(f'<div class="line"><time>{p["year"]}</time><div><strong><a href="{route}">{escape(q["title"])}</a></strong><small>{escape(q["program"])} · {escape(q["result"])}</small></div></div>')
+            title = q["title"]
+            body = breadcrumb(True) + f'<div class="detail-hero"><div class="entry-year">{p["year"]} · {escape(q["program"])}</div><h1>{escape(title)}</h1><p>{escape(q["summary"])}</p></div>'
+            body += heading(labels["mentoring"], q["mentoring"]) + heading(labels["result"], q["result"])
+            body += heading(labels["sources"], q["evidence"])
+            if p.get("links"):
+                links = "".join(f'<p><a href="{escape(url, quote=True)}">{escape(kt if ko else et)} ↗</a></p>' for kt,et,url in p["links"])
+                body += f'<div class="lead-copy">{links}</div>'
+            body += f'<div class="detail-bottom"><div><a href="{archive}">{labels["all"]} →</a> · <a href="{root}records/">{labels["awards"]}</a></div><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
+            page(route, title, q["program"]+" · "+q["summary"], body)
+
+        body = breadcrumb() + f'<div class="detail-hero"><h1>{labels["archive"]}</h1><p>{labels["intro"]}</p></div><div class="archive-list year-list">{"".join(rows)}</div>'
+        body += f'<div class="detail-bottom"><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
+        page(archive, labels["archive"], labels["intro"], body)
+        # A project archive link is added below the existing featured projects, without
+        # replacing the existing education content or changing the homepage design.
+        marker = '<div class="archive-list year-list">'
+        assert marker in template
+        link = f'<div class="lead-copy"><p><a href="{archive}">{labels["all"]} ({len(projects)}) →</a></p></div>\n'
+        template_path.write_text(template.replace(marker, link + marker, 1), encoding="utf-8")

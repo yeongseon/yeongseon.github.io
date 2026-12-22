@@ -16,13 +16,4 @@ the [Azure Functions Python DX Toolkit](../azure-functions-python/index.md).
 thin entry point, blueprints, a services boundary that keeps business logic out
 of your triggers, typed configuration, and where the DX toolkit fits.
 
-## Coming next
-
-More articles I'm drafting:
-
-- Structured logging best practices for Azure Functions Python
-- Testing Azure Functions Python locally
-- Generating OpenAPI docs for Azure Functions HTTP triggers
-- Request validation with Pydantic in Azure Functions
-
 Want to follow along? Watch the work on [GitHub](https://github.com/yeongseon).

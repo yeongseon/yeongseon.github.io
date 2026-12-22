@@ -51,6 +51,51 @@ def raster_pdf(jpeg, output):
     out.extend(f"trailer\n<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode())
     output.write_bytes(out)
 
+def apply_branding(site, urls):
+    """Use a single visual identity on personal pages, without affecting docs."""
+    brand_path = "assets/brand"
+    dest = site / brand_path
+    dest.mkdir(parents=True, exist_ok=True)
+    for filename in ("logo.png", "favicon-48.png", "favicon-32.png",
+                     "apple-touch-icon.png", "favicon.ico",
+                     "share-ko-v1.png", "share-en-v1.png"):
+        shutil.copy2(ROOT / brand_path / filename, dest / filename)
+    for url in urls:
+        route = url.removeprefix(BASE)
+        path = site / route / "index.html"
+        content = path.read_text(encoding="utf-8")
+        lang = "ko" if route.startswith("ko/") else "en"
+        alt = ("최영선 — 소프트웨어 엔지니어 · 멘토" if lang == "ko"
+               else "Yeongseon Choe — Software Engineer · Mentor")
+        image = BASE + brand_path + "/share-" + lang + "-v1.png"
+        metadata = f'''
+<link rel="icon" href="/{brand_path}/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/{brand_path}/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/{brand_path}/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/{brand_path}/apple-touch-icon.png">
+<meta property="og:site_name" content="yeongseon.dev">
+<meta property="og:image" content="{image}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{alt}">
+<meta name="twitter:image" content="{image}">
+<meta name="twitter:image:alt" content="{alt}">
+<style id="personal-brand">header a.logo{{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}}header a.logo img{{width:25px;height:25px;display:block;flex:none}}@media(max-width:650px){{header a.logo{{gap:5px}}header a.logo img{{width:20px;height:20px}}}}@media(max-width:380px){{header a.logo img{{display:none}}}}</style>
+'''
+        if 'id="personal-brand"' in content:
+            continue
+        content, count = re.subn(r'(<meta name="twitter:card" content=")summary(">)',
+                                 r'\g<1>summary_large_image\2', content)
+        assert count == 1, f"Missing or duplicate Twitter card: {path}"
+        content, count = re.subn(r'(<a class="logo" href="[^"]+">)yeongseon\.dev(</a>)',
+                                 lambda m: m[1] + '<img src="/assets/brand/favicon-48.png" width="25" height="25" alt="">yeongseon.dev' + m[2],
+                                 content)
+        assert count == 1, f"Missing or duplicate site logo: {path}"
+        content, count = re.subn(r'</head>', lambda m: metadata + m[0], content, count=1)
+        assert count == 1, f"Missing head: {path}"
+        path.write_text(content, encoding="utf-8")
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--site-root",type=Path,default=Path("site"))
@@ -63,6 +108,7 @@ def main():
             target=site/path; target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(ROOT/path,target); urls.append(BASE+prefix+route)
     render_mentoring_projects(site, urls)
+    apply_branding(site, urls)
     dest=site/"assets/awards"; dest.mkdir(parents=True,exist_ok=True)
     for name in EVIDENCE:
         source=ROOT/"assets/awards"/(name+".jpg")

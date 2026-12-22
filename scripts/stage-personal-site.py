@@ -6,6 +6,7 @@ import shutil
 import struct
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from stage_mentoring_projects import render_mentoring_projects
 
 ROOT = Path(__file__).resolve().parent.parent / "personal-site"
 BASE = "https://yeongseon.dev/"
@@ -61,6 +62,7 @@ def main():
             path=prefix+route+"index.html"
             target=site/path; target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(ROOT/path,target); urls.append(BASE+prefix+route)
+    render_mentoring_projects(site, urls)
     dest=site/"assets/awards"; dest.mkdir(parents=True,exist_ok=True)
     for name in EVIDENCE:
         source=ROOT/"assets/awards"/(name+".jpg")

@@ -58,7 +58,8 @@ def apply_branding(site, urls):
     dest.mkdir(parents=True, exist_ok=True)
     for filename in ("logo.png", "favicon-48.png", "favicon-32.png",
                      "apple-touch-icon.png", "favicon.ico",
-                     "share-ko-v1.png", "share-en-v1.png"):
+                     "share-ko-v1.png", "share-en-v1.png",
+                     "share-ko-v2.png", "share-en-v2.png"):
         shutil.copy2(ROOT / brand_path / filename, dest / filename)
     for url in urls:
         route = url.removeprefix(BASE)
@@ -67,12 +68,12 @@ def apply_branding(site, urls):
         lang = "ko" if route.startswith("ko/") else "en"
         alt = ("최영선 — 소프트웨어 엔지니어 · 멘토" if lang == "ko"
                else "Yeongseon Choe — Software Engineer · Mentor")
-        image = BASE + brand_path + "/share-" + lang + "-v1.png"
+        image = BASE + brand_path + "/share-" + lang + "-v2.png"
         metadata = f'''
-<link rel="icon" href="/{brand_path}/favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="/{brand_path}/favicon-32.png">
-<link rel="icon" type="image/png" sizes="48x48" href="/{brand_path}/favicon-48.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/{brand_path}/apple-touch-icon.png">
+<link rel="icon" href="/{brand_path}/favicon.ico?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/{brand_path}/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="48x48" href="/{brand_path}/favicon-48.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/{brand_path}/apple-touch-icon.png?v=2">
 <meta property="og:site_name" content="yeongseon.dev">
 <meta property="og:image" content="{image}">
 <meta property="og:image:type" content="image/png">
@@ -89,7 +90,7 @@ def apply_branding(site, urls):
                                  r'\g<1>summary_large_image\2', content)
         assert count == 1, f"Missing or duplicate Twitter card: {path}"
         content, count = re.subn(r'(<a class="logo" href="[^"]+">)yeongseon\.dev(</a>)',
-                                 lambda m: m[1] + '<img src="/assets/brand/favicon-48.png" width="25" height="25" alt="">yeongseon.dev' + m[2],
+                                 lambda m: m[1] + '<img src="/assets/brand/favicon-48.png?v=2" width="25" height="25" alt="">yeongseon.dev' + m[2],
                                  content)
         assert count == 1, f"Missing or duplicate site logo: {path}"
         content, count = re.subn(r'</head>', lambda m: metadata + m[0], content, count=1)

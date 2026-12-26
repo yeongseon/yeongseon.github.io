@@ -8,9 +8,10 @@
       "summary": "중소 선사가 선박 운항 중 발생하는 온실가스 배출량을 계산하고 환경 규제에 대응할 수 있도록 돕는 시스템.",
       "mentoring": "스마트해운물류×ICT 멘토로 해결사 팀을 지도했다.",
       "result": "지도팀 대상(해양수산부 장관상)",
-      "evidence": "운영사무국 수상 통보, 성과보고회 보도",
+      "evidence": "우수 프로젝트 선발대회 2차 평가 결과(26_HP043) 및 성과보고회 관련 보도",
       "role": "프로젝트 멘토",
-      "work": "선박 운항 데이터에 기반해 탄소집약도(CII)를 산정·예측하고, 환경 규제에 대응할 수 있는 운항 의사결정 지원 서비스를 기획했다."
+      "work": "선박 운항 데이터에 기반해 탄소집약도(CII)를 산정·예측하고, 환경 규제에 대응할 수 있는 운항 의사결정 지원 서비스를 기획했다.",
+      "stackLabel": "확인된 기술 주제"
     },
     "en": {
       "program": "Smart Shipping & Logistics × ICT Mentoring",
@@ -18,9 +19,10 @@
       "summary": "A system designed to help smaller shipping companies calculate greenhouse gas emissions and respond to environmental regulations.",
       "mentoring": "Mentored the team in the Smart Shipping & Logistics × ICT program.",
       "result": "Grand Prize (Minister of Oceans and Fisheries Award), awarded to the team",
-      "evidence": "Organizer's award notification and event coverage",
+      "evidence": "Second-round competition results (26_HP043) and event coverage",
       "role": "Project mentor",
-      "work": "The team designed a service to estimate and forecast carbon intensity from ship operational data and support decisions under emissions regulations."
+      "work": "The team designed a service to estimate and forecast carbon intensity from ship operational data and support decisions under emissions regulations.",
+      "stackLabel": "Documented technical topics"
     },
     "links": [
       [
@@ -28,6 +30,33 @@
         "Event coverage",
         "https://www.fnnews.com/news/202612021440298282"
       ]
+    ],
+    "technical": {
+      "status": "concept",
+      "ko": {
+        "note": "수상 통보와 프로젝트명에 근거한 개념 흐름입니다. 예측 모델, 저장소 및 배포 환경은 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Conceptual flow based on the award notification and project title. The model, storage and deployment environment remain unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "선박 운항 데이터",
+            "CII 산정·예측",
+            "운항 의사결정 지원"
+          ],
+          "en": [
+            "Vessel operating data",
+            "CII calculation and forecasting",
+            "Operational decision support"
+          ]
+        }
+      ]
+    },
+    "stack": [
+      "CII (Carbon Intensity Indicator)",
+      "Vessel operational data"
     ]
   },
   {
@@ -54,7 +83,30 @@
       "IoT sensors",
       "Time-series analysis",
       "3D digital twin"
-    ]
+    ],
+    "technical": {
+      "status": "concept",
+      "ko": {
+        "note": "개설심의 자료의 프로젝트 주제에서 확인되는 설계 방향이며, 실제 연결 방식이나 완성 여부는 확인하지 못했습니다."
+      },
+      "en": {
+        "note": "Planned direction from the project approval record; implementation and integration have not been verified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "밀폐공간 IoT 센서",
+            "시계열 분석",
+            "3D 디지털 트윈 모니터링"
+          ],
+          "en": [
+            "Confined-space IoT sensors",
+            "Time-series analysis",
+            "3D digital twin monitoring"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2025-moorisense",
@@ -97,7 +149,42 @@
       "Encoder",
       "Motor control",
       "Desktop dashboard"
-    ]
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "논문에 기록된 센서·제어 구성과 공식 수상작 설명을 바탕으로 재구성했습니다."
+      },
+      "en": {
+        "note": "Reconstructed from the sensor and control design in the paper and the official winning-project description."
+      },
+      "flows": [
+        {
+          "ko": [
+            "로드셀 · 초음파 센서 · 엔코더",
+            "장력·거리 분석",
+            "임계값 알림 · 대시보드"
+          ],
+          "en": [
+            "Load cell · ultrasonic sensor · encoder",
+            "Tension and distance analysis",
+            "Threshold alerts · dashboard"
+          ]
+        },
+        {
+          "ko": [
+            "장력 불균형 감지",
+            "모터 제어",
+            "복수 윈치 장력 조절"
+          ],
+          "en": [
+            "Tension imbalance detection",
+            "Motor control",
+            "Coordinated winch adjustment"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2025-edge-traffic-ai",
@@ -128,7 +215,30 @@
     "stack": [
       "Edge computing",
       "On-device AI"
-    ]
+    ],
+    "technical": {
+      "status": "concept",
+      "ko": {
+        "note": "중간 기록에서 확인된 기술 주제만 표현했습니다. 모델, 하드웨어, 신고 연동의 실제 구현은 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Only the technical direction in the interim record is shown. The model, hardware and reporting integration remain unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "교통 영상",
+            "엣지·온디바이스 AI 분석",
+            "위반 탐지 및 신고 지원"
+          ],
+          "en": [
+            "Traffic video",
+            "Edge/on-device AI analysis",
+            "Violation detection and reporting support"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2025-infrastructure-as-a-block",
@@ -151,7 +261,17 @@
       "role": "Project mentor",
       "period": "Apr–Jul 2025 activity"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "limited",
+      "ko": {
+        "note": "프로젝트명과 중간보고서 기록은 확인되지만 블록 모델, 실행 엔진, 저장소의 세부 구조를 뒷받침할 자료는 추가 확인이 필요합니다."
+      },
+      "en": {
+        "note": "The title and interim-report record are available, but evidence for the block model, execution engine and repository structure is still needed."
+      },
+      "flows": []
+    }
   },
   {
     "slug": "2025-green-whisper",
@@ -176,7 +296,17 @@
       "work": "The project explored a service concept using AI to support interactions between people and plants.",
       "period": "Apr–Jul 2025 activity"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "limited",
+      "ko": {
+        "note": "AI 기반 식물 교감이라는 주제 외에 센서, 모델, 서비스 구조를 확인할 근거가 부족합니다."
+      },
+      "en": {
+        "note": "The AI-assisted plant interaction concept is documented; sensors, model and service architecture remain unverified."
+      },
+      "flows": []
+    }
   },
   {
     "slug": "2025-smart-hrd-ideas",
@@ -201,7 +331,30 @@
       "period": "29 July 2025",
       "work": "Reviewed technology idea proposals from three vocational high-school teams and prepared written feedback on 29 July 2025."
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "review",
+      "ko": {
+        "note": "서면 아이디어 검토 활동으로, 단일 시스템을 구축하는 프로젝트가 아니므로 시스템 아키텍처 대신 멘토링 흐름을 표시했습니다."
+      },
+      "en": {
+        "note": "This was a written idea-review assignment rather than development of a single system; the diagram shows the mentoring process."
+      },
+      "flows": [
+        {
+          "ko": [
+            "팀별 아이디어 산출물",
+            "서면 검토",
+            "팀별 피드백 제출"
+          ],
+          "en": [
+            "Team idea proposals",
+            "Written review",
+            "Feedback for each team"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2024-autonomous-delivery-robot",
@@ -238,7 +391,42 @@
       "RealSense",
       "IMU",
       "ODROID"
-    ]
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "최종보고서에 명시된 항법·센서·구동 구성을 요약했습니다. 세부 ROS 토픽 및 노드 배치는 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "The final report describes navigation, sensors and actuation; the detailed ROS topic and node topology is not verified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "u-blox F9P · NRTK 보정",
+            "위치 추정 · 경유점",
+            "DBPRM 전역 경로"
+          ],
+          "en": [
+            "u-blox F9P · NRTK correction",
+            "Position and waypoints",
+            "DBPRM global path"
+          ]
+        },
+        {
+          "ko": [
+            "LiDAR · RealSense · IMU",
+            "장애물 회피 · 국소 경로",
+            "차동구동 로봇"
+          ],
+          "en": [
+            "LiDAR · RealSense · IMU",
+            "Obstacle avoidance · local planning",
+            "Differential-drive robot"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2024-careersync",
@@ -249,9 +437,9 @@
       "summary": "채용 공고를 직접 찾아다니는 부담을 줄이기 위해, 최신 채용정보와 사용자의 경력·관심사를 연결해 답변하는 RAG 챗봇을 개발했다.",
       "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
       "result": "지도팀 입선",
-      "evidence": "최종보고서 및 공개 백엔드·AI 저장소",
+      "evidence": "최종보고서, 공개 AI 소스(main.py, db_service.py, gpt_service.py, redis_service.py, recommand_service.py), 백엔드 build.gradle 및 README",
       "role": "프로젝트 멘토",
-      "work": "채용 공고 크롤링과 Airflow 데이터 수집 파이프라인, ChromaDB 기반 검색·생성, 사용자 이력과 대화 맥락을 반영한 채용 추천을 구성했다. Spring Boot 백엔드는 Azure SQL Database·Cosmos DB·Redis를 사용하며 AI 모듈은 Docker Compose로 실행하도록 구성했다."
+      "work": "채용정보 수집과 Airflow 파이프라인을 최종보고서에 기록했다. 공개 AI 코드는 질문 임베딩을 생성하고 ChromaDB 유사 문서를 검색하며, Redis 대화 이력과 문서를 프롬프트에 결합해 GPT-4o 답변을 생성하려는 구조를 담고 있다. 채용정보 반환 및 관심 기술 추출 코드도 확인된다. Spring Boot 저장소에서는 Java 11·Gradle·JPA 의존성을 확인했으나 공개 사용자 API 일부는 주석 처리돼 있어 전체 연동 완성도를 단정하지 않았다."
     },
     "en": {
       "program": "Hanium ICT Mentoring",
@@ -259,9 +447,9 @@
       "summary": "A RAG chatbot connecting current job listings with a user's career history and interests.",
       "mentoring": "Served as the Hanium ICT project mentor.",
       "result": "Team selected for recognition",
-      "evidence": "Final report and public backend and AI repositories",
+      "evidence": "Final report; public AI source (main.py, db_service.py, gpt_service.py, redis_service.py, recommand_service.py); backend build.gradle and README",
       "role": "Project mentor",
-      "work": "The team built job-data crawling and Airflow ingestion, ChromaDB retrieval and generation, and personalized recommendations based on user history and chat context. The Spring Boot backend uses Azure SQL Database, Cosmos DB and Redis; the AI module is configured for Docker Compose."
+      "work": "The final report documents job ingestion and an Airflow pipeline. Public AI code contains question embedding, ChromaDB similarity retrieval, Redis conversation context and GPT-4o prompt construction, plus job-listing and interest-extraction logic. The Spring Boot repository confirms Java 11, Gradle and JPA dependencies, but some public user API code is commented out; full integration is not established."
     },
     "links": [
       [
@@ -289,8 +477,64 @@
       "Azure Cosmos DB",
       "Airflow",
       "Docker",
-      "GitHub Actions"
-    ]
+      "GitHub Actions",
+      "GPT-4o",
+      "Pydantic",
+      "Uvicorn",
+      "Gradle",
+      "Spring Data JPA"
+    ],
+    "technical": {
+      "status": "code",
+      "ko": {
+        "note": "AI 저장소의 FastAPI, 검색·생성 및 Redis 코드와 최종보고서의 수집·백엔드 설계를 구분해 요약했습니다. 전체 시스템의 실행 및 운영 상태는 검증하지 않았습니다."
+      },
+      "en": {
+        "note": "The AI repository confirms FastAPI, retrieval/generation and Redis code; ingestion and backend design are documented in the final report. End-to-end runtime and deployment were not tested."
+      },
+      "flows": [
+        {
+          "ko": [
+            "채용 공고",
+            "크롤링 · Airflow (보고서)",
+            "ChromaDB"
+          ],
+          "en": [
+            "Job postings",
+            "Crawling · Airflow (report)",
+            "ChromaDB"
+          ]
+        },
+        {
+          "ko": [
+            "사용자 질문",
+            "FastAPI · 임베딩 검색",
+            "ChromaDB 문서 + Redis 대화 맥락",
+            "OpenAI GPT-4o",
+            "답변·채용 정보"
+          ],
+          "en": [
+            "User question",
+            "FastAPI · embedding search",
+            "ChromaDB documents + Redis context",
+            "OpenAI GPT-4o",
+            "Answer and job listings"
+          ]
+        },
+        {
+          "ko": [
+            "React 화면 (보고서)",
+            "Spring Boot API (설계)",
+            "Azure SQL · Cosmos DB · Redis (보고서)"
+          ],
+          "en": [
+            "React UI (report)",
+            "Spring Boot API (design)",
+            "Azure SQL · Cosmos DB · Redis (report)"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2024-campus-notice-rag",
@@ -300,9 +544,9 @@
       "title": "KAGGOM CHAT — RAG 기반 학사 공지 알림 챗봇",
       "summary": "여러 학사 공지에서 필요한 정보를 찾아야 하는 학생들을 위해 학교 공지 내용을 질문으로 검색할 수 있는 챗봇을 개발했다.",
       "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
-      "evidence": "프로젝트 최종보고서(개인 보관)",
+      "evidence": "최종보고서(개인 보관) 및 공개 KAGGOM CHAT 프론트엔드 코드",
       "role": "프로젝트 멘토",
-      "work": "학교 공지 수집, 문서 임베딩과 코사인 유사도 기반 Top-K 검색, 출처 링크를 포함한 응답을 구성했다. 학과·학년·관심사에 맞춘 공지, 이미지 텍스트 인식 및 번역 기능도 보고서에 기록되어 있다.",
+      "work": "학교 공지 수집, 문서 임베딩과 코사인 유사도 기반 Top-K 검색, 출처 링크를 포함한 응답을 구성했다. 학과·학년·관심사에 맞춘 공지, 이미지 텍스트 인식 및 번역 기능도 보고서에 기록되어 있다. 공개 프론트엔드에서는 React·TypeScript 채팅 화면, Axios로 질문 전송, 응답과 출처 URL 표시, 학과·학년·관심사 설정 화면을 확인했다.",
       "result": "팀이 채팅 및 사용자 설정 화면을 포함한 웹 시제품을 제작했다."
     },
     "en": {
@@ -310,12 +554,18 @@
       "title": "KAGGOM CHAT — RAG chatbot for academic notices",
       "summary": "The team developed a chatbot so students could query academic announcements instead of manually browsing multiple notices.",
       "mentoring": "Served as the Hanium ICT project mentor.",
-      "evidence": "Project final report (private archive)",
+      "evidence": "Project final report (private archive) and public KAGGOM CHAT frontend source",
       "role": "Project mentor",
-      "work": "The project collected campus notices and used document embeddings with cosine-similarity top-K retrieval and linked sources. The report also describes personalized notices, image text recognition and translation.",
+      "work": "The project collected campus notices and used document embeddings with cosine-similarity top-K retrieval and linked sources. The report also describes personalized notices, image text recognition and translation. The public frontend includes a React/TypeScript chat interface, Axios question submission, answer and source URL display, and major, year and interest settings.",
       "result": "The team produced a web prototype with chat and profile settings."
     },
-    "links": [],
+    "links": [
+      [
+        "GitHub — 프론트엔드",
+        "GitHub — frontend",
+        "https://github.com/Kaggom/Kaggom_FE"
+      ]
+    ],
     "stack": [
       "Python",
       "JavaScript",
@@ -323,8 +573,49 @@
       "RAG",
       "LLM",
       "Embeddings",
-      "Cosine similarity"
-    ]
+      "Cosine similarity",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Axios"
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "보고서의 RAG 처리 방식과 공개 프론트엔드의 채팅 구조를 참고했습니다. 백엔드 RAG 소스는 확인하지 못했습니다."
+      },
+      "en": {
+        "note": "The report describes RAG processing; public frontend code shows a chat interface. The RAG backend source was not verified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "학교 공지 수집",
+            "문서 임베딩",
+            "코사인 유사도 Top-K 검색"
+          ],
+          "en": [
+            "Campus notice collection",
+            "Document embeddings",
+            "Cosine-similarity top-K retrieval"
+          ]
+        },
+        {
+          "ko": [
+            "React 채팅 UI",
+            "질문 전송",
+            "검색 문서 + LLM (보고서)",
+            "응답 · 출처 링크"
+          ],
+          "en": [
+            "React chat UI",
+            "Question submission",
+            "Retrieved documents + LLM (report)",
+            "Answer and source links"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2024-smart-parking",
@@ -358,7 +649,32 @@
       "HTML",
       "CSS",
       "JavaScript"
-    ]
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "보고서에 명시된 설계 흐름입니다. 실제 모델 파일과 서비스 배포는 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Design flow documented in the report; model artifacts and deployment are unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "주차장 카메라",
+            "YOLO 영상 분석 · 차량 인식",
+            "SQLite 주차 상태·이력",
+            "웹 화면 · 알림"
+          ],
+          "en": [
+            "Parking camera",
+            "YOLO analysis · vehicle recognition",
+            "SQLite occupancy and history",
+            "Web UI · alerts"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2024-festival-ai-chatbot",
@@ -371,7 +687,8 @@
       "evidence": "2024년 실전역량 프로젝트 멘토링 일지",
       "role": "프로젝트 멘토",
       "work": "지역 축제와 행사 정보를 모아 사용자가 원하는 일정·행사를 챗봇으로 찾는 서비스 기획.",
-      "period": "2024.10–11"
+      "period": "2024.10–11",
+      "stackLabel": "멘토링에서 제안한 기술"
     },
     "en": {
       "program": "AI Academy practical project",
@@ -381,9 +698,37 @@
       "evidence": "Practical project mentoring logs",
       "role": "Project mentor",
       "work": "Designed a service concept for finding festival schedules and events using a chatbot.",
-      "period": "Oct–Nov 2024"
+      "period": "Oct–Nov 2024",
+      "stackLabel": "Technologies proposed during mentoring"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "review",
+      "ko": {
+        "note": "멘토링 일지에 기록된 MVP 제안입니다. 확장 인프라는 논의 사항으로 실제 구축 여부는 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "MVP proposal from mentoring logs. Scaling infrastructure was discussed, not verified as implemented."
+      },
+      "flows": [
+        {
+          "ko": [
+            "지역 축제 · 행사 정보",
+            "RAG 챗봇 MVP",
+            "이용자 질문 · 행사 안내"
+          ],
+          "en": [
+            "Regional event information",
+            "RAG chatbot MVP",
+            "User question and event guidance"
+          ]
+        }
+      ]
+    },
+    "stack": [
+      "RAG",
+      "LLM"
+    ]
   },
   {
     "slug": "2024-wonkwang-helper",
@@ -396,7 +741,8 @@
       "evidence": "멘토링 결과보고서 3회",
       "role": "프로젝트 멘토",
       "work": "팀의 웹 서비스 기능과 UI 시나리오, 백엔드 코드 및 데이터베이스 구조를 검토했다.",
-      "period": "2024.10.22–11.22"
+      "period": "2024.10.22–11.22",
+      "stackLabel": "멘토링에서 검토한 기술"
     },
     "en": {
       "program": "Wonkwang University SW Venture Talent Program",
@@ -406,9 +752,39 @@
       "evidence": "Three mentoring reports",
       "role": "Project mentor",
       "work": "Reviewed service functions, UI scenarios, backend code and database structure.",
-      "period": "22 Oct–22 Nov 2024"
+      "period": "22 Oct–22 Nov 2024",
+      "stackLabel": "Technologies reviewed during mentoring"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "review",
+      "ko": {
+        "note": "멘토링에서 검토한 웹 개발 구조입니다. 실제 DB 엔진 및 배포 환경은 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Web development structure reviewed during mentoring; the database engine and deployment environment remain unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "사용자 UI 시나리오",
+            "REST API · Swagger",
+            "백엔드 · DB 테이블"
+          ],
+          "en": [
+            "User interface scenarios",
+            "REST API · Swagger",
+            "Backend · database tables"
+          ]
+        }
+      ]
+    },
+    "stack": [
+      "REST API",
+      "Swagger",
+      "GitHub Projects",
+      "Relational database design"
+    ]
   },
   {
     "slug": "2024-marine-debris-detection",
@@ -445,7 +821,32 @@
       "AI Hub underwater image dataset",
       "mAP",
       "Object detection"
-    ]
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "학술대회 논문에 기록된 모델 학습·평가 흐름입니다. 실시간 현장 장비 연동은 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Training and evaluation flow described in the paper. Live field-device integration is not verified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "AI Hub 수중 이미지 · 9개 범주",
+            "YOLOv5 n/s/m/l/x 학습",
+            "객체 탐지 결과",
+            "mAP 비교"
+          ],
+          "en": [
+            "AI Hub underwater images · nine categories",
+            "YOLOv5 n/s/m/l/x training",
+            "Object detections",
+            "mAP comparison"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2023-cat-disease",
@@ -466,7 +867,17 @@
       "evidence": "Project final report (private archive)",
       "role": "Project mentor"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "limited",
+      "ko": {
+        "note": "질병 진단 프로젝트 기록과 고양이 사진 분류 관련 문의 메일이 있지만 동일 시스템의 모델 및 구현으로 확정할 근거가 부족합니다."
+      },
+      "en": {
+        "note": "The disease-diagnosis record and an email about cat image classification exist, but there is insufficient evidence to establish the model or implementation of the same system."
+      },
+      "flows": []
+    }
   },
   {
     "slug": "2023-eat-it",
@@ -477,9 +888,10 @@
       "summary": "IT 분야의 정보를 카드뉴스 형식으로 쉽게 전달하는 AI 기반 플랫폼.",
       "mentoring": "한이음 ICT 프로젝트 멘토로 참여했다.",
       "result": "지도팀 장려상 기록",
-      "evidence": "공모전 평가 안내 및 최종보고서",
+      "evidence": "2023년 4월 제출 수행계획서, 공모전 평가 결과 안내 및 기존 최종보고서 기록",
       "role": "프로젝트 멘토",
-      "work": "IT 정보를 카드뉴스로 구성해 이용자가 기술 분야의 정보를 쉽게 읽을 수 있도록 하는 플랫폼을 기획·개발했다."
+      "work": "제출한 계획서에는 IT 기사를 수집해 요약하고, 생성 이미지와 결합해 카드뉴스를 제작하는 기능을 명시했다. 관심 분야 선택, 챗봇 기반 구독, 이메일 전달 및 개발자 취업 정보 제공을 설계 범위에 포함했다. Azure Functions·Service Bus·Storage·Cosmos DB, Application Insights 및 Key Vault는 제안된 기술이며 실제 사용 여부는 확인되지 않았다.",
+      "stackLabel": "수행계획서 기술 스택"
     },
     "en": {
       "program": "Hanium ICT Mentoring",
@@ -487,11 +899,59 @@
       "summary": "An AI-based platform presenting IT information in accessible card-news form.",
       "mentoring": "Served as the Hanium ICT project mentor.",
       "result": "Team encouragement award recorded",
-      "evidence": "Competition evaluation notice and final report",
+      "evidence": "April 2023 submitted project plan, competition evaluation notice and existing final-report record",
       "role": "Project mentor",
-      "work": "Designed and developed a platform presenting technology information in easy-to-read card news."
+      "work": "The submitted plan specifies collection and summarization of IT news, generated images and card-news assembly. It also proposes category selection, chatbot subscriptions, email delivery and developer career information. Azure Functions, Service Bus, Storage, Cosmos DB, Application Insights and Key Vault were proposed; their use in the final implementation is not verified.",
+      "stackLabel": "Stack proposed in the project plan"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "concept",
+      "ko": {
+        "note": "2023년 제출한 수행계획서의 아키텍처와 기능 목록입니다. 각 Azure 서비스의 실제 구현·배포는 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Architecture and feature scope from the 2023 submitted project plan; implementation and deployment of individual Azure services are unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "IT 기사 수집",
+            "Azure OpenAI 뉴스 요약",
+            "DALL·E 이미지 생성",
+            "카드뉴스 제작·배포"
+          ],
+          "en": [
+            "Technology news collection",
+            "Azure OpenAI summarization",
+            "DALL·E image generation",
+            "Card-news creation and distribution"
+          ]
+        },
+        {
+          "ko": [
+            "Azure Functions · Service Bus (계획)",
+            "Azure Storage · Cosmos DB (계획)",
+            "구독 · 이메일 제공 (계획)"
+          ],
+          "en": [
+            "Azure Functions · Service Bus (planned)",
+            "Azure Storage · Cosmos DB (planned)",
+            "Subscription · email delivery (planned)"
+          ]
+        }
+      ]
+    },
+    "stack": [
+      "Azure OpenAI Service",
+      "DALL·E 2",
+      "Azure Functions",
+      "Azure Storage",
+      "Azure Service Bus",
+      "Azure Cosmos DB",
+      "Application Insights",
+      "Azure Key Vault"
+    ]
   },
   {
     "slug": "2023-coating-inspection",
@@ -530,7 +990,42 @@
       "OneDrive / Excel",
       "Figma",
       "GitHub"
-    ]
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "개발보고서에 기록된 검사 앱의 이미지 업로드·판별·기록 흐름입니다."
+      },
+      "en": {
+        "note": "Image upload, classification and recording flow documented in the development report."
+      },
+      "flows": [
+        {
+          "ko": [
+            "불량 유형별 이미지 · 라벨링",
+            "Azure Custom Vision 학습",
+            "정상·불량 판별"
+          ],
+          "en": [
+            "Defect images · labeling",
+            "Azure Custom Vision training",
+            "Normal/defective classification"
+          ]
+        },
+        {
+          "ko": [
+            "Power Apps 검사 화면",
+            "Blob Storage 이미지 업로드 · 모델 판별",
+            "OneDrive Excel 결과·URL"
+          ],
+          "en": [
+            "Power Apps inspection UI",
+            "Blob Storage upload · model inference",
+            "OneDrive Excel results and URLs"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2023-eve-disease-diagnosis",
@@ -575,7 +1070,32 @@
       "Image preprocessing",
       "QD-OLED",
       "Quantum CMOS"
-    ]
+    ],
+    "technical": {
+      "status": "concept",
+      "ko": {
+        "note": "논문에서 제안한 연구 구조이며 임상 검증 또는 진단 정확도가 확보되었다는 뜻은 아닙니다."
+      },
+      "en": {
+        "note": "Research architecture proposed in the paper, not evidence of clinical validation or established diagnostic accuracy."
+      },
+      "flows": [
+        {
+          "ko": [
+            "QD-OLED · 양자 CMOS 패턴 이미지",
+            "크기 조정 · 정규화",
+            "CNN · 전이학습",
+            "웹 기반 분석 (제안)"
+          ],
+          "en": [
+            "QD-OLED · quantum CMOS pattern images",
+            "Resize · normalize",
+            "CNN · transfer learning",
+            "Web-based analysis (proposed)"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2023-handwriting-classification",
@@ -606,7 +1126,32 @@
       "CNN",
       "Visual Studio Code",
       "GitHub"
-    ]
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "중간보고서의 웹 UI·CNN 분류 설계입니다. Azure ML 사용은 검토했지만 실제 적용하지 않았습니다."
+      },
+      "en": {
+        "note": "Web UI and CNN classification design in the interim report. Azure ML was considered but not used."
+      },
+      "flows": [
+        {
+          "ko": [
+            "필기체 이미지 입력",
+            "웹 UI",
+            "CNN 문자 분류",
+            "디지털 문자 결과 (설계)"
+          ],
+          "en": [
+            "Handwriting image input",
+            "Web UI",
+            "CNN character classification",
+            "Digital character result (design)"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2023-housing-recommendation",
@@ -616,9 +1161,9 @@
       "title": "개인 맞춤형 주거 지역 추천 서비스",
       "summary": "가격뿐 아니라 교통, 안전, 생활 편의시설 등을 고려해 개인 선호에 맞는 지역을 추천하고 지도·대시보드로 보여주는 웹 서비스.",
       "mentoring": "데이터 수집, 프론트엔드, 백엔드 및 추천 알고리즘으로 나눈 팀 작업의 진행을 함께 점검했다.",
-      "evidence": "중간보고서, 수상 기록 및 특허 출원 통지서",
+      "evidence": "중간보고서, 최종 발표자료, 수상 및 특허 출원 통지서",
       "role": "프로젝트 멘토",
-      "work": "공공데이터를 수집하고 결측치·이상치를 정리해 지역별 특성을 벡터화했다. 지식 기반 추천 모델을 샘플 데이터로 검증하고, 협업 필터링과 결합하는 하이브리드 추천 구조를 설계했다. React·Power BI 지도와 통계 대시보드, Node.js REST API, 챗봇을 구성하는 과제를 진행했다.",
+      "work": "공공데이터를 수집하고 결측치·이상치를 정리해 지역별 특성을 벡터화했다. 지식 기반 추천 모델을 샘플 데이터로 검증하고, 협업 필터링과 결합하는 하이브리드 추천 구조를 설계했다. React·Power BI 지도와 통계 대시보드, Node.js REST API, 챗봇을 구성하는 과제를 진행했다. 최종 발표자료에는 문헌 PDF를 RAG로 분석해 사용자 특성별 가중치의 근거로 활용하고, 설문 선호도와 지역 특성 점수를 결합하는 과정도 기록돼 있다. Azure OpenAI(gpt-35-turbo)와 Azure Cognitive Search가 발표자료에 명시되어 있다.",
       "result": "지도팀 수상. 「개인 맞춤형 주거 지역 추천 시스템」 공동 특허 출원(2023.12.19, 10-2023-0186077).",
       "period": "2023.06.01–12.01",
       "stackLabel": "중간보고서 개발 환경"
@@ -628,9 +1173,9 @@
       "title": "Personalized neighborhood recommendation service",
       "summary": "A web service to recommend neighborhoods based on personal preferences such as transport, safety and amenities, with map and dashboard views.",
       "mentoring": "I reviewed the team's progress across data collection, frontend, backend and the recommendation algorithm.",
-      "evidence": "Interim report, award record and patent filing notification",
+      "evidence": "Interim report, final presentation, award and patent filing notification",
       "role": "Project mentor",
-      "work": "The team collected public datasets, handled missing values and outliers and vectorized neighborhood attributes. It tested a knowledge-based recommender on sample data and designed a hybrid with collaborative filtering. The project covered React and Power BI maps and dashboards, Node.js REST APIs and a chatbot.",
+      "work": "The team collected public datasets, handled missing values and outliers and vectorized neighborhood attributes. It tested a knowledge-based recommender on sample data and designed a hybrid with collaborative filtering. The project covered React and Power BI maps and dashboards, Node.js REST APIs and a chatbot. The final presentation also describes RAG analysis of literature PDFs for profile-based weight selection and a scoring scheme combining survey preferences and neighborhood attributes. It lists Azure OpenAI (gpt-35-turbo) and Azure Cognitive Search.",
       "result": "Team award; jointly filed a Korean patent application for a personalized residential area recommendation system (19 Dec 2023, 10-2023-0186077).",
       "period": "1 Jun–1 Dec 2023",
       "stackLabel": "Development environment in interim report"
@@ -645,8 +1190,58 @@
       "Express",
       "MongoDB",
       "Power BI",
-      "Power Virtual Agents"
-    ]
+      "Power Virtual Agents",
+      "Azure OpenAI Service",
+      "Azure Cognitive Search",
+      "Azure Developer CLI"
+    ],
+    "technical": {
+      "status": "report",
+      "ko": {
+        "note": "중간보고서와 최종 발표자료의 추천 방식 및 생성형 AI 구성을 요약했습니다. 서비스 운영 또는 클라우드 배포 상태는 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Reconstructed from the interim report and final presentation, including recommendation and generative AI design. Production deployment is unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "공공데이터",
+            "결측·이상치 처리 · 지역 특성 벡터",
+            "추천 모델"
+          ],
+          "en": [
+            "Public datasets",
+            "Missing/outlier handling · neighborhood feature vectors",
+            "Recommendation model"
+          ]
+        },
+        {
+          "ko": [
+            "문헌·뉴스 PDF",
+            "Azure Cognitive Search · Azure OpenAI (발표)",
+            "사용자 특성별 가중치"
+          ],
+          "en": [
+            "Literature and news PDFs",
+            "Azure Cognitive Search · Azure OpenAI (presentation)",
+            "Profile-based weights"
+          ]
+        },
+        {
+          "ko": [
+            "설문 · 선호도 + 지역 특성",
+            "콘텐츠 기반 · 협업 필터링 설계",
+            "지역 추천 · React/Power BI 시각화"
+          ],
+          "en": [
+            "Survey preferences + regional features",
+            "Content-based · collaborative filtering design",
+            "Area recommendations · React/Power BI visualization"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2023-azure-python-oss",
@@ -683,7 +1278,32 @@
       "Azure Functions",
       "Git",
       "GitHub"
-    ]
+    ],
+    "technical": {
+      "status": "workflow",
+      "ko": {
+        "note": "단일 서비스 구축이 아니라 SDK의 업스트림 기여 활동이므로 기여 과정을 정리했습니다."
+      },
+      "en": {
+        "note": "This was upstream SDK contribution rather than a single deployed service; the diagram shows the contribution workflow."
+      },
+      "flows": [
+        {
+          "ko": [
+            "Azure SDK·도구·문서 이슈 탐색",
+            "코드·문서 작업",
+            "PR · 리뷰",
+            "기여 결과 · 데모 공유"
+          ],
+          "en": [
+            "Azure SDK/tooling/docs issue discovery",
+            "Code and documentation changes",
+            "PR · review",
+            "Contribution results and demos"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2022-azure-python-oss",
@@ -692,28 +1312,62 @@
       "program": "오픈소스 컨트리뷰션 아카데미",
       "title": "Azure SDK·Python 도구 오픈소스 기여",
       "summary": "Azure SDK와 Python 개발 도구, 문서에 기여하는 활동.",
-      "mentoring": "Azure SDK·Python 도구 오픈소스 기여 프로젝트 멘토로 참여했다.",
-      "result": "지도팀 장려상(정보통신산업진흥원장상)",
-      "evidence": "수상 증빙 및 활동 기록",
+      "mentoring": "Azure SDK 개발 및 PR 리뷰 경험을 공유하고, 팀별 작업과 문서화를 지원했다. 팀의 개발 가이드를 GitHub Markdown으로 공개하는 방향도 제안했다.",
+      "result": "지도팀 장려상(정보통신산업진흥원장상) · 팀 발표자료 기준 이슈 20건, PR 108건(머지 수 아님)",
+      "evidence": "2022 OSSCA 최종평가 발표자료 및 수상 증빙",
       "role": "프로젝트 멘토",
-      "work": "Azure Python SDK 및 개발 도구의 오픈소스 기여 활동."
+      "work": "팀은 azure-sdk-for-python에서 asyncio.run 전환, macOS test-proxy 인증서 가이드, SDK 테스트의 API 버전 선택 개선을 기여 사례로 발표했다. 이슈 20건과 PR 108건을 제출했으며 모든 팀원이 기여에 참여했다고 최종 발표자료에 기록되어 있다."
     },
     "en": {
       "program": "Open Source Contribution Academy",
       "title": "Azure SDK and Python tooling contributions",
       "summary": "An open source contribution project around Azure SDKs, Python development tools and documentation.",
-      "mentoring": "Mentored contributors working on Azure SDK and Python tooling.",
-      "result": "Team encouragement award (NIPA President's Award)",
-      "evidence": "Award evidence and activity record",
+      "mentoring": "Shared Azure SDK development and PR review experience, supported team collaboration and documentation, and proposed publishing the team's development guides as GitHub Markdown.",
+      "result": "Team encouragement award (NIPA President's Award) · 20 issues and 108 PRs submitted (team presentation; not merged count)",
+      "evidence": "2022 OSSCA final evaluation presentation and award evidence",
       "role": "Project mentor",
-      "work": "Open source contribution activity for the Azure Python SDK and development tools."
+      "work": "The team presented three examples from azure-sdk-for-python: switching to asyncio.run, documenting macOS test-proxy certificate setup, and improving API-version selection in SDK tests. Its final presentation reported 20 issues and 108 PRs submitted, with every team member contributing."
     },
-    "links": [],
+    "links": [
+      [
+        "GitHub — Azure Python SDK (기여 대상)",
+        "GitHub — Azure Python SDK (upstream target)",
+        "https://github.com/Azure/azure-sdk-for-python"
+      ]
+    ],
     "stack": [
       "Python",
       "Azure SDK",
+      "asyncio",
+      "Azure SDK test-proxy",
+      "Git",
       "GitHub"
-    ]
+    ],
+    "technical": {
+      "status": "workflow",
+      "ko": {
+        "note": "팀 최종평가 발표자료의 실제 기여 사례와 협업 흐름을 정리했습니다. 집계는 팀 전체의 제출 기준이며 머지 건수는 아닙니다."
+      },
+      "en": {
+        "note": "Based on the team's final presentation and contribution examples. Counts are team-wide submissions, not merged PR counts."
+      },
+      "flows": [
+        {
+          "ko": [
+            "azure-sdk-for-python 이슈",
+            "재현 · 코드 및 문서 수정",
+            "PR · 업스트림 리뷰",
+            "팀별 공유 · 문서화"
+          ],
+          "en": [
+            "azure-sdk-for-python issues",
+            "Reproduce · edit code and docs",
+            "PR · upstream review",
+            "Team sharing · documentation"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2022-connectogram",
@@ -722,22 +1376,22 @@
       "program": "군장병 공개SW 온라인 해커톤",
       "title": "커넥토그램 (Connectogram)",
       "summary": "사이버 자산의 네트워크 연결과 이상 징후를 시각화해 관제 및 분석 업무를 지원하는 대시보드 프로젝트.",
-      "mentoring": "2022 군장병 공개SW 해커톤 ACOC 팀의 기술 멘토로 참여했다.",
+      "mentoring": "중간점검표에서 기간 내 구현 가능성과 역량별 역할 분담을 점검했다. REST API 설계, 테스트 코드, 문서화 보완을 요청했고 프론트엔드·백엔드 연동과 기능별 완성도를 점검하도록 안내했다.",
       "result": "지도팀 육군참모총장상 · 멘토 개인 감사장",
-      "evidence": "감사장, 참가자 프로젝트 소개·회고 및 공식 공개 저장소",
+      "evidence": "멘토링 중간점검표, 감사장, 공개 팀 저장소의 client·backend·frontend 코드",
       "role": "기술 멘토",
-      "work": "클라이언트에서 연결 데이터를 수집해 서버에 전달하고, 자산별 통신 기록을 그래프로 시각화했다. 자산 상태 대시보드, 위협 분석, 지도 및 보고서, 가입 승인과 로그인 기능을 구현했다.",
+      "work": "Python 클라이언트가 연결 정보를 주기적으로 수집해 JSON으로 서버에 전달하고, Express API가 연결 정보 조회 및 저장을 처리한다. MySQL 조회 모듈과 React 대시보드의 그래프·차트 라이브러리를 확인했다. 자산 상태와 통신 관계를 시각화하며 분석 화면을 구성했다.",
       "period": "2022.09–11"
     },
     "en": {
       "program": "Military Open Source Software Online Hackathon",
       "title": "Connectogram",
       "summary": "A dashboard project supporting monitoring and analysis of cyber assets through network connection visualization.",
-      "mentoring": "Served as the ACOC team's technical mentor during the 2022 military open source hackathon.",
+      "mentoring": "The mid-project review assessed feasibility within the schedule and role allocation. I identified improvements in REST API design, test code and documentation, and recommended checking frontend/backend integration and feature completeness.",
       "result": "Army Chief of Staff Award (team); personal letter of appreciation",
-      "evidence": "Letter of appreciation, participant project page and retrospective, and public repository",
+      "evidence": "Mentoring mid-project review, letter of appreciation and public client/backend/frontend source",
       "role": "Technical mentor",
-      "work": "The team collected connection data from a client and sent it to a server, visualized asset communications, and implemented asset dashboards, threat analysis, maps, reports, signup approval and login.",
+      "work": "A Python client periodically collects connection information and sends JSON to the server. Express APIs handle connection-history retrieval and storage, with MySQL query modules and React graph/chart dependencies. The dashboard visualizes asset status and communication relationships.",
       "period": "Sep–Nov 2022"
     },
     "links": [
@@ -758,10 +1412,40 @@
       ]
     ],
     "stack": [
-      "React",
+      "Python",
+      "React 18",
       "Node.js",
-      "Python"
-    ]
+      "Express",
+      "MySQL",
+      "Cytoscape.js",
+      "Nivo",
+      "MUI"
+    ],
+    "technical": {
+      "status": "code",
+      "ko": {
+        "note": "공개 Python 클라이언트, Express 라우터, MySQL 의존성 및 React 시각화 라이브러리에서 확인한 주요 컴포넌트입니다."
+      },
+      "en": {
+        "note": "Main components verified in the public Python client, Express router, MySQL dependencies and React visualization libraries."
+      },
+      "flows": [
+        {
+          "ko": [
+            "Python 연결 정보 수집기",
+            "Express REST API · 분석",
+            "MySQL 연결 이력",
+            "React · Cytoscape · 차트 대시보드"
+          ],
+          "en": [
+            "Python connection collector",
+            "Express REST API · analysis",
+            "MySQL connection history",
+            "React · Cytoscape · chart dashboard"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2022-ai-face-recognition",
@@ -772,9 +1456,9 @@
       "summary": "OpenCV로 입력 이미지에서 얼굴을 검출하는 웹 애플리케이션을 개발했다.",
       "mentoring": "Python 웹 개발, GitHub 협업, Azure App Service 배포와 OpenCV 이미지 처리 실습을 지도했다.",
       "result": "지도팀 동상.",
-      "evidence": "팀 최종 발표자료 및 수상 증빙",
+      "evidence": "2022년 최종 발표자료 및 공개 source: facerecognition/models.py, views.py, forms.py, requirements.txt",
       "role": "프로젝트 멘토",
-      "work": "Django 기반 웹 화면에 OpenCV Haar Cascade 얼굴 검출을 연결했다. Azure Web App 배포와 GitHub 공동 작업을 학습하고 기능 테스트를 진행했다.",
+      "work": "Django ModelForm으로 이미지를 받아 모델의 저장 단계에서 Pillow·NumPy로 변환하고 OpenCV 회색조 처리 및 Haar Cascade 검출을 수행했다. 검출 영역에 경계 상자를 그린 JPEG를 저장한 뒤 상세 화면에 표시한다. 발표자료에는 Azure App Service 배포 실습과 기능 테스트가 기록되어 있다.",
       "period": "2022.09–12"
     },
     "en": {
@@ -783,9 +1467,9 @@
       "summary": "The team developed a web application detecting faces in input images with OpenCV.",
       "mentoring": "Guided Python web development, GitHub collaboration, Azure App Service deployment and OpenCV image processing.",
       "result": "Team Bronze Award.",
-      "evidence": "Final team presentation and award evidence",
+      "evidence": "2022 final presentation and public source: facerecognition/models.py, views.py, forms.py, requirements.txt",
       "role": "Project mentor",
-      "work": "Connected OpenCV Haar Cascade face detection to a Django web interface, practiced Azure Web App deployment and GitHub collaboration, and tested the application.",
+      "work": "The Django ModelForm accepts an image. On model save, Pillow and NumPy convert the image, OpenCV applies grayscale preprocessing and Haar Cascade detection, and the app draws bounding boxes. The resulting JPEG is saved and displayed in a detail view. The presentation documents Azure App Service deployment practice and functional testing.",
       "period": "Sep–Dec 2022"
     },
     "links": [
@@ -802,8 +1486,38 @@
       "Haar Cascade",
       "Azure App Service",
       "HTML",
-      "GitHub"
-    ]
+      "GitHub",
+      "Pillow",
+      "NumPy",
+      "WhiteNoise"
+    ],
+    "technical": {
+      "status": "code",
+      "ko": {
+        "note": "최종 발표자료 및 공개 Django 모델·뷰·폼 코드로 확인했습니다. 얼굴의 신원 식별이 아니라 이미지 속 얼굴 영역 검출입니다."
+      },
+      "en": {
+        "note": "Verified in the final presentation and public Django model, view and form code. The application detects face regions, not personal identity."
+      },
+      "flows": [
+        {
+          "ko": [
+            "사용자 이미지 업로드",
+            "Django FaceForm · 모델 저장",
+            "Pillow/NumPy · OpenCV 회색조",
+            "Haar Cascade 검출 · 경계 상자",
+            "JPEG 결과 화면"
+          ],
+          "en": [
+            "User image upload",
+            "Django FaceForm · model save",
+            "Pillow/NumPy · OpenCV grayscale",
+            "Haar Cascade detection · bounding boxes",
+            "JPEG results page"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2021-azure-python-oss",
@@ -830,7 +1544,28 @@
     "stack": [
       "Python",
       "Azure SDK"
-    ]
+    ],
+    "technical": {
+      "status": "workflow",
+      "ko": {
+        "note": "연도별 활동 기록과 지원서에서 확인되는 기여 대상입니다. 개별 PR 및 구현 세부 정보는 확인되지 않았습니다."
+      },
+      "en": {
+        "note": "Contribution scope from the annual activity record and application. Individual PRs and specific implementation details remain unverified."
+      },
+      "flows": [
+        {
+          "ko": [
+            "Azure Python SDK",
+            "오픈소스 코드·문서 기여"
+          ],
+          "en": [
+            "Azure Python SDK",
+            "Open-source code and documentation contributions"
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "2021-remote-cat-butler",
@@ -853,7 +1588,17 @@
       "evidence": "Industry mentoring and award evidence",
       "role": "Industry mentor"
     },
-    "links": []
+    "links": [],
+    "technical": {
+      "status": "limited",
+      "ko": {
+        "note": "산학 멘토링과 금상 기록은 확인되나 센서, 서버, 원격 제어 방식에 대한 구현 자료는 추가 확인이 필요합니다."
+      },
+      "en": {
+        "note": "Industry mentoring and the gold award are documented, but sensors, server and remote-control implementation still need evidence."
+      },
+      "flows": []
+    }
   },
   {
     "slug": "2020-sqlalchemy-hana",
@@ -906,6 +1651,41 @@
       "pytest",
       "Git",
       "GitHub"
-    ]
+    ],
+    "technical": {
+      "status": "workflow",
+      "ko": {
+        "note": "참가자 보고서에 나타난 데이터베이스 실습과 업스트림 기여 과정입니다. 특정 서비스 배포 구조가 아닙니다."
+      },
+      "en": {
+        "note": "Database exercises and upstream contribution workflow documented in participant reports, not a deployed service architecture."
+      },
+      "flows": [
+        {
+          "ko": [
+            "Python 애플리케이션",
+            "SQLAlchemy Core/ORM",
+            "SQLite 또는 HANA dialect · DB"
+          ],
+          "en": [
+            "Python application",
+            "SQLAlchemy Core/ORM",
+            "SQLite or HANA dialect · database"
+          ]
+        },
+        {
+          "ko": [
+            "업스트림 코드·이슈",
+            "pytest 실습 · 수정",
+            "GitHub PR 시도"
+          ],
+          "en": [
+            "Upstream code and issues",
+            "pytest exercises · changes",
+            "GitHub PR attempts"
+          ]
+        }
+      ]
+    }
   }
 ]

@@ -12,6 +12,13 @@ def render_mentoring_projects(site, urls):
     projects = json.loads(RECORDS.read_text(encoding="utf-8"))
     assert len({p["slug"] for p in projects}) == len(projects)
     for project in projects:
+        technical = project["technical"]
+        assert technical["status"] in ("code", "report", "concept", "workflow", "review", "limited")
+        assert all(technical[lang]["note"] for lang in ("ko", "en"))
+        assert bool(technical["flows"]) == (technical["status"] != "limited")
+        for flow in technical["flows"]:
+            assert len(flow["ko"]) == len(flow["en"]) >= 2
+            assert all(flow[lang] and all(flow[lang]) for lang in ("ko", "en"))
         assert re.fullmatch(r"[0-9]{4}-[a-z0-9-]+", project["slug"])
         assert all(project[lang][field] for lang in ("ko", "en")
                    for field in ("program", "title", "summary", "role", "evidence"))
@@ -63,7 +70,7 @@ def render_mentoring_projects(site, urls):
                            lambda m: m[1]+BASE.rstrip("/")+r+m[2], h)
             # Keep the existing site's type, spacing, and breakpoints; long project titles
             # need a narrower size than the one-word section title.
-            h += '<style>.mentoring-project .detail-hero{display:block}.mentoring-project.detail-rich .detail-hero h1{font-size:clamp(32px,4.6vw,62px);letter-spacing:-.05em;overflow-wrap:anywhere;margin:0 0 18px}.mentoring-project.detail-rich .detail-hero p{max-width:880px}.mentoring-project .detail-top{flex-wrap:wrap}.mentoring-project .year-list .line strong a{overflow-wrap:anywhere}.mentoring-project .year-list .line small{overflow-wrap:anywhere}</style>'
+            h += '<style>.mentoring-project .detail-hero{display:block}.mentoring-project.detail-rich .detail-hero h1{font-size:clamp(32px,4.6vw,62px);letter-spacing:-.05em;overflow-wrap:anywhere;margin:0 0 18px}.mentoring-project.detail-rich .detail-hero p{max-width:880px}.mentoring-project .detail-top{flex-wrap:wrap}.mentoring-project .year-list .line strong a{overflow-wrap:anywhere}.mentoring-project .year-list .line small{overflow-wrap:anywhere}.mentoring-project .architecture{margin:0;padding:22px 0 26px;border-bottom:1px solid var(--line)}.architecture figcaption{font-size:13px;color:var(--muted);margin-bottom:14px}.architecture-flow{display:flex;align-items:stretch;gap:26px;padding:0;margin:0 0 13px;list-style:none}.architecture-flow li{position:relative;display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;padding:14px 10px;border:1px solid var(--line);background:var(--bg);text-align:center;overflow-wrap:anywhere;font-size:13px;font-weight:650;line-height:1.55}.architecture-flow li:not(:last-child)::after{content:"→";position:absolute;right:-23px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:18px;font-weight:400}.architecture .architecture-note{margin:14px 0 0;font-size:13px;color:var(--muted);line-height:1.7}@media(max-width:650px){.architecture-flow{flex-direction:column;gap:24px}.architecture-flow li{min-height:48px;flex:auto;padding:12px 14px}.architecture-flow li:not(:last-child)::after{content:"↓";top:auto;bottom:-24px;right:50%;transform:translateX(50%)}}</style>'
             nav = re.sub(r'href="([^"]+)"', lambda m: 'href="'+urljoin(edu,m[1])+'"', header)
             nav = re.sub(r'(<a class="lang-toggle"[^>]*href=")[^"]*(")', lambda m: m[1]+(en_route if ko else ko_route)+m[2], nav)
             html = h+"</head><body><div class=\"wrap\">"+nav+'<main><section class="detail detail-rich standalone mentoring-project">'+body+"</section></main>"+footer+"</div></body></html>"
@@ -74,6 +81,35 @@ def render_mentoring_projects(site, urls):
 
         def heading(title, content):
             return f'<div class="detail-heading"><h2>{escape(title)}</h2></div><div class="lead-copy"><p>{escape(content)}</p></div>'
+
+        def technical_diagram(technical):
+            status = technical["status"]
+            titles = {
+                "code": ("시스템 아키텍처", "System architecture"),
+                "report": ("시스템 아키텍처", "System architecture"),
+                "concept": ("개념 설계", "Proposed architecture"),
+                "workflow": ("기술·기여 흐름", "Technical contribution workflow"),
+                "review": ("멘토링·설계 흐름", "Mentoring and design workflow"),
+                "limited": ("기술 자료 확인 범위", "Technical evidence"),
+            }
+            badges = {
+                "code": ("공개 코드 확인", "Public source reviewed"),
+                "report": ("보고서·발표자료 기반", "Report / presentation"),
+                "concept": ("계획·연구 수준", "Proposed / conceptual"),
+                "workflow": ("활동 기록 기반", "Activity records"),
+                "review": ("멘토링 기록 기반", "Mentoring records"),
+                "limited": ("구현 세부 정보 미확인", "Implementation details unverified"),
+            }
+            i = 0 if ko else 1
+            title, badge = titles[status][i], badges[status][i]
+            note = escape(technical[lang]["note"])
+            section = f'<div class="detail-heading"><h2>{escape(title)}</h2></div>'
+            section += f'<figure class="architecture"><figcaption><strong>{escape(badge)}</strong></figcaption>'
+            for flow in technical["flows"]:
+                # Each independent sequence has its own ordered list; connectors are decorative.
+                nodes = "".join(f'<li><span>{escape(node)}</span></li>' for node in flow[lang])
+                section += f'<ol class="architecture-flow">{nodes}</ol>'
+            return section + f'<p class="architecture-note">{note}</p></figure>'
 
         def breadcrumb(detail=False):
             return (f'<div class="detail-top"><a class="back" href="{edu}">{labels["home"]}</a>'
@@ -91,6 +127,7 @@ def render_mentoring_projects(site, urls):
             body = breadcrumb(True) + f'<div class="detail-hero"><div class="entry-year">{period} · {escape(q["program"])}</div><h1>{escape(title)}</h1><p>{escape(q["summary"])}</p><p><strong>{labels["role"]}:</strong> {escape(q["role"])}</p></div>'
             if p.get("stack"):
                 body += heading(q.get("stackLabel", labels["stack"]), " · ".join(p["stack"]))
+            body += technical_diagram(p["technical"])
             if q.get("work"):
                 body += heading(labels["work"], q["work"])
             if q.get("mentoring"):

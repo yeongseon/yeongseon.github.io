@@ -30,7 +30,6 @@ TOOLS=(
   "knowledge|azure-functions-knowledge-python|main"
   "db|azure-functions-db-python|main"
   "cookbook|azure-functions-cookbook-python|main"
-  "practical-guide|azure-functions-practical-guide|main"
 )
 
 if [[ ! -d "$SITE_ROOT" ]]; then
@@ -96,3 +95,6 @@ echo "stage-docs: done"
 
 # Overlay the bilingual personal homepage after all documentation is assembled.
 python3 scripts/stage-personal-site.py --site-root "$SITE_ROOT"
+
+# The former practical guide is no longer published. Keep a public notice only.
+python3 scripts/stage_retired_guide.py --site-root "$SITE_ROOT"

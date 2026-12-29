@@ -14,7 +14,6 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ROUTES = ("", "about/", "tech/", "education/", "records/", "contact/")
 EVIDENCE = ("ack", "appreciation", "army-2022", "confirmation-1", "confirmation-2",
             "confirmation-3", "confirmation-4", "itops", "kibwa-2022", "kibwa-2023", "ossca-2022", "university-2021")
-BEACON = """<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "325f7a8be7f445f3996e61acb209f46c"}'></script>"""
 
 def raster_pdf(jpeg, output):
     """Create a one-page PDF from the already-redacted JPEG; no source text layer."""
@@ -127,9 +126,7 @@ def main():
     old=robots.read_text() if robots.exists() else "User-agent: *\nAllow: /\n"
     sitemap="Sitemap: "+BASE+"sitemap-index.xml"
     if sitemap not in old.splitlines(): robots.write_text(old.rstrip()+"\n"+sitemap+"\n")
-    for path in site.rglob("*.html"):
-        text=path.read_text(encoding="utf-8")
-        if "static.cloudflareinsights.com/beacon.min.js" not in text and re.search(r"</body>",text,re.I):
-            path.write_text(re.sub(r"</body>",lambda m: BEACON+m.group(),text,count=1,flags=re.I),encoding="utf-8")
+    # Cloudflare Web Analytics is installed automatically at the proxied edge.
+    # Do not add a second manual beacon to the GitHub Pages artifact.
     print(f"stage-personal-site: {len(urls)} bilingual pages, {len(EVIDENCE)} redacted proofs")
 if __name__=="__main__": main()

@@ -11,7 +11,7 @@ GitHub Pages deploys through [the Deploy site workflow](.github/workflows/deploy
 triggered by pushes to `main` or a manual workflow dispatch:
 
 1. Build the central site with MkDocs.
-2. Run [`scripts/stage-docs.sh`](scripts/stage-docs.sh) to build each project's
+2. Run [`scripts/stage-docs.sh`](scripts/stage-docs.sh) to build each public project's
    documentation from its own repository and stage it under
    `site/azure-functions-python/<tool>/`.
 3. Upload the assembled `site/` artifact and deploy it to GitHub Pages.
@@ -54,3 +54,14 @@ must not inject a manual copy. Before changes to the proxy or analytics settings
 verify that exactly one beacon appears on the deployed homepage, Korean pages,
 and representative documentation pages. If automatic installation is removed,
 review the analytics setup before introducing a manual snippet.
+
+## Retired practical guide route
+
+The former `/azure-functions-python/practical-guide/` documentation is no longer
+included in the public site. The build does not access its source repository or
+republish its contents. A short bilingual, noindex notice remains at the legacy
+root URL, and the site's 404 page directs old guide subpaths to that notice.
+The retired guide is excluded from the sitemap index and IndexNow list; other
+public documentation builds must still succeed normally.
+Run the focused staging checks with
+`python3 -m unittest discover -s scripts -p test_stage_retired_guide.py`.

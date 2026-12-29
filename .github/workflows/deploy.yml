@@ -28,6 +28,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Check retired guide staging
+        run: python3 -m unittest discover -s scripts -p test_stage_retired_guide.py
+
       - name: Build central site
         run: mkdocs build --strict
 
@@ -89,8 +92,7 @@ jobs:
                 \"https://yeongseon.dev/azure-functions-python/durable-graph/\",
                 \"https://yeongseon.dev/azure-functions-python/knowledge/\",
                 \"https://yeongseon.dev/azure-functions-python/db/\",
-                \"https://yeongseon.dev/azure-functions-python/cookbook/\",
-                \"https://yeongseon.dev/azure-functions-python/practical-guide/\"
+                \"https://yeongseon.dev/azure-functions-python/cookbook/\"
               ]
             }" \
             -w "\nIndexNow HTTP %{http_code}\n"

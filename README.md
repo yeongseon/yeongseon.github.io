@@ -42,7 +42,15 @@ weekly or on manual dispatch; neither job deploys the site.
 The approved English (`/`) and Korean (`/ko/`) pages live in `personal-site/`.
 After MkDocs and the tool documentation are assembled, `scripts/stage-personal-site.py`
 overlays the 12 personal pages, merges their canonical URLs into the central sitemap,
-keeps the existing documentation routes and sitemap index, and adds the site's
-Cloudflare Web Analytics beacon. Only the explicitly approved, redacted JPEGs
+and keeps the existing documentation routes and sitemap index. Only the explicitly approved, redacted JPEGs
 are staged; downloadable PDFs are constructed from those same images, without
 an original text layer. Do not commit original award documents or private review materials.
+
+## Web Analytics
+
+Cloudflare Web Analytics uses **Automatic setup** for the proxied custom domain
+`yeongseon.dev`. The edge injects the analytics beacon; the GitHub Pages build
+must not inject a manual copy. Before changes to the proxy or analytics settings,
+verify that exactly one beacon appears on the deployed homepage, Korean pages,
+and representative documentation pages. If automatic installation is removed,
+review the analytics setup before introducing a manual snippet.

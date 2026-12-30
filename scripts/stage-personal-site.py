@@ -7,6 +7,7 @@ import struct
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from stage_mentoring_projects import render_mentoring_projects
+from personal_site_ux import enhance_personal_page
 
 ROOT = Path(__file__).resolve().parent.parent / "personal-site"
 BASE = "https://yeongseon.dev/"
@@ -94,7 +95,7 @@ def apply_branding(site, urls):
         assert count == 1, f"Missing or duplicate site logo: {path}"
         content, count = re.subn(r'</head>', lambda m: metadata + m[0], content, count=1)
         assert count == 1, f"Missing head: {path}"
-        path.write_text(content, encoding="utf-8")
+        path.write_text(enhance_personal_page(content, lang), encoding="utf-8")
 
 def main():
     p=argparse.ArgumentParser()

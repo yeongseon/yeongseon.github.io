@@ -61,14 +61,19 @@ for entry in "${TOOLS[@]}"; do
     "$PIP" install --quiet -r "$src/requirements-docs.txt"
   fi
 
-  python3 - "$src/mkdocs.yml" "${BASE_URL}/${SUBROOT}/${name}/" <<'PY'
+  python3 - "$src/mkdocs.yml" "${BASE_URL}/${SUBROOT}/${name}/" "$BASE_URL" <<'PY'
 import re, sys
-path, url = sys.argv[1], sys.argv[2]
+path, url, base = sys.argv[1:]
 text = open(path, encoding="utf-8").read()
 if re.search(r"(?m)^site_url:", text):
     text = re.sub(r"(?m)^site_url:.*$", f"site_url: {url}", text)
 else:
     text = f"site_url: {url}\n" + text
+# Add cross-site navigation in the assembled documentation only.
+# The upstream repo remains untouched; external nav entries are valid MkDocs URLs.
+if url.endswith("/cookbook/") and re.search(r"(?m)^nav:\s*$", text):
+    entries = f"nav:\n  - Personal site: {base}/\n  - Technology: {base}/tech/\n  - DX Toolkit: {base}/azure-functions-python/"
+    text = re.sub(r"(?m)^nav:\s*$", lambda _: entries, text, count=1)
 open(path, "w", encoding="utf-8").write(text)
 PY
 
@@ -98,3 +103,6 @@ python3 scripts/stage-personal-site.py --site-root "$SITE_ROOT"
 
 # The former practical guide is no longer published. Keep a public notice only.
 python3 scripts/stage_retired_guide.py --site-root "$SITE_ROOT"
+
+# Validate that every declared sitemap and its child URLs resolve inside the artifact.
+python3 scripts/check-site-sitemaps.py --site-root "$SITE_ROOT" --base-url "$BASE_URL"

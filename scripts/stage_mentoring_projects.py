@@ -116,12 +116,14 @@ def render_mentoring_projects(site, urls):
                     + (f'<span>/</span><a class="back" href="{archive}">{labels["archive"]}</a>' if detail else f'<span>/</span><span>{labels["archive"]}</span>')
                     + "</div>")
 
-        rows = []
+        rows = {key: [] for key in ('hanium', 'maritime', 'other')}
         for p in projects:
             q = p[lang]
             route = archive + p["slug"] + "/"
             metadata = " · ".join(filter(None, (q["program"], q.get("result"))))
-            rows.append(f'<div class="line"><time>{p["year"]}</time><div><strong><a href="{route}">{escape(q["title"])}</a></strong><small>{escape(metadata)}</small></div></div>')
+            program = p['en']['program'].lower()
+            group = 'hanium' if 'hanium' in program else 'maritime' if 'maritime' in program or 'shipping' in program else 'other'
+            rows[group].append(f'<div class="line"><time>{p["year"]}</time><div><strong><a href="{route}">{escape(q["title"])}</a></strong><small>{escape(metadata)}</small></div></div>')
             title = q["title"]
             period = escape(q.get("period", str(p["year"])))
             body = breadcrumb(True) + f'<div class="detail-hero"><div class="entry-year">{period} · {escape(q["program"])}</div><h1>{escape(title)}</h1><p>{escape(q["summary"])}</p><p><strong>{labels["role"]}:</strong> {escape(q["role"])}</p></div>'
@@ -146,7 +148,13 @@ def render_mentoring_projects(site, urls):
             body += f'<div class="detail-bottom"><div><a href="{archive}">{labels["all"]} →</a> · <a href="{root}records/">{labels["awards"]}</a></div><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
             page(route, title + (" · 프로젝트 멘토링" if ko else " · Project Mentoring"), q["program"]+" · "+q["summary"], body)
 
-        body = breadcrumb() + f'<div class="detail-hero"><h1>{labels["archive"]}</h1><p>{labels["intro"]}</p></div><div class="archive-list year-list">{"".join(rows)}</div>'
+        groups = {"hanium": "한이음" if ko else "Hanium",
+                  "maritime": "스마트해운물류" if ko else "Smart maritime logistics",
+                  "other": "그 밖의 프로그램" if ko else "Other programs"}
+        jump = " · ".join(f'<a href="#{key}">{label} ({len(rows[key])})</a>' for key, label in groups.items())
+        body = breadcrumb() + f'<div class="detail-hero"><h1>{labels["archive"]}</h1><p>{labels["intro"]}</p></div><p>{jump}</p>'
+        for key, label in groups.items():
+            body += f'<div class="detail-heading" id="{key}"><h2>{label}</h2></div><div class="archive-list year-list">{"".join(rows[key])}</div>'
         body += f'<div class="detail-bottom"><a class="solid" href="{root}contact/">{labels["contact"]}</a></div>'
         page(archive, labels["seo_archive"], labels["intro"] + (" 한이음 ICT, 스마트해운물류, 오픈소스 등 프로젝트별 기술과 수행 내용을 살펴보세요." if ko else " Explore Hanium ICT, maritime logistics and open-source projects with their technical and mentoring records."), body)
         # A project archive link is added below the existing featured projects, without
